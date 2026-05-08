@@ -1,0 +1,447 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "size_chart": {
+          "type": "size_chart",
+          "settings": {
+            "size_chart": "size-guide"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_labels": true,
+            "picker_type": "button",
+            "product_dynamic_variants_enable": true,
+            "color_swatches": true
+          }
+        },
+        "sales_point": {
+          "type": "sales_point",
+          "settings": {
+            "icon": "globe",
+            "text": "Free worldwide shipping"
+          }
+        },
+        "inventory_status": {
+          "type": "inventory_status",
+          "settings": {
+            "inventory_threshold": 10,
+            "inventory_transfers_enable": true
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "surface_pickup_enable": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_tab": false
+          }
+        },
+        "tab": {
+          "type": "tab",
+          "settings": {
+            "title": "Shipping information",
+            "content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>",
+            "page": ""
+          }
+        },
+        "contact": {
+          "type": "contact",
+          "settings": {
+            "title": "Ask a question",
+            "phone": false
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "price",
+        "size_chart",
+        "variant_picker",
+        "sales_point",
+        "inventory_status",
+        "buy_buttons",
+        "description",
+        "tab",
+        "contact",
+        "share"
+      ],
+      "settings": {
+        "sku_enable": false,
+        "image_position": "right",
+        "image_size": "large",
+        "product_zoom_enable": true,
+        "thumbnail_position": "below",
+        "thumbnail_height": "flexible",
+        "thumbnail_arrows": false,
+        "mobile_layout": "full",
+        "enable_video_looping": true,
+        "product_video_style": "muted"
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "disabled": true,
+      "settings": {
+        "max_width": true
+      }
+    },
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "image-1": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Made in Canada",
+            "title_size": 63,
+            "subheading": "Quality goods since 1988",
+            "link": "",
+            "link_text": "Our history",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#ffffff",
+            "text_align": "vertical-center horizontal-center",
+            "image": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 12
+          }
+        }
+      },
+      "block_order": ["image-1"],
+      "disabled": true,
+      "settings": {
+        "section_height": "650px",
+        "mobile_height": "300px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "featured-collection-1": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "More top picks",
+        "heading_size": "h2",
+        "home_featured_products": "muttonhead",
+        "per_row": 3,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots": {
+      "type": "hotspots",
+      "blocks": {
+        "product-1": {
+          "type": "product",
+          "settings": {
+            "featured_product": "chunky-toque-army-1",
+            "vertical": 31,
+            "horizontal": 69
+          }
+        },
+        "product-2": {
+          "type": "product",
+          "settings": {
+            "featured_product": "camping-hoodie-sand-polar-fleece-1",
+            "vertical": 75,
+            "horizontal": 65
+          }
+        }
+      },
+      "block_order": ["product-1", "product-2"],
+      "settings": {
+        "title": "Shop the look",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "",
+        "indent_image": false,
+        "image_position": "right",
+        "hotspot_style": "bag",
+        "hotspot_color": "#000000"
+      }
+    },
+    "text-with-icons": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block-1": {
+          "type": "text_block",
+          "settings": {
+            "icon": "plant",
+            "title": "Fair Trade",
+            "text": "<p>We proudly partner with Fair Trade Certified cotton and wool Factories.</p>"
+          }
+        },
+        "text_block-2": {
+          "type": "text_block",
+          "settings": {
+            "icon": "recycle",
+            "title": "100% Recycled",
+            "text": "<p>Our textiles are made of 100% recycled materials.</p>"
+          }
+        },
+        "text_block-3": {
+          "type": "text_block",
+          "settings": {
+            "icon": "globe",
+            "title": "81% Less",
+            "text": "<p>Our organic cotton uses 81% LESS water than conventional cotton.</p>"
+          }
+        }
+      },
+      "block_order": ["text_block-1", "text_block-2", "text_block-3"],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "align_text": "center",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#dfdfdf",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "hero-video": {
+      "type": "hero-video",
+      "settings": {
+        "title": "Made in canada",
+        "title_size": 50,
+        "subheading": "",
+        "link_text": "Our story",
+        "link": "",
+        "color_accent": "rgba(0,0,0,0)",
+        "text_align": "vertical-center horizontal-center",
+        "video_url": "https://www.youtube.com/watch?v=i3e7UOoSEuQ",
+        "overlay_opacity": 0,
+        "section_height": "450px",
+        "mobile_height": "auto"
+      }
+    },
+    "countdown": {
+      "type": "countdown",
+      "blocks": {
+        "content": {
+          "type": "content",
+          "settings": {
+            "heading": "Black Friday Sale",
+            "heading_size": "h2",
+            "text": "<p>Hurry up! Only this weekend, get an additional 30% off your entire order if you spend 120$ or more!</p>",
+            "content_alignment": "left"
+          }
+        },
+        "timer": {
+          "type": "timer",
+          "settings": {
+            "year": 2026,
+            "month": "01",
+            "day": "1",
+            "hour": "03",
+            "minute": "00",
+            "hide_timer": false,
+            "text": ""
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_link": "",
+            "button": "Shop Collection",
+            "button_style": "solid"
+          }
+        }
+      },
+      "block_order": ["content", "timer", "button"],
+      "settings": {
+        "layout": "banner",
+        "full_width": true,
+        "text_color": "#ffffff",
+        "background_color": "#181515",
+        "background_image": "",
+        "overlay_color": "#000000",
+        "overlay_opacity": 12
+      }
+    },
+    "featured-collection-2": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "CLEARANCE",
+        "heading_size": "h2",
+        "home_featured_products": "sale",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "background-image-text": {
+      "type": "background-image-text",
+      "settings": {
+        "subtitle": "",
+        "title": "Designed for comfort.",
+        "heading_size": "h2",
+        "text": "<p>Above all else we design all our garments to be comfortable first and stylish second.</p><p>We believe no one should have to deal with fast fashion, scratchy fabrics, and poor fits.</p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "",
+        "layout": "left",
+        "height": 550,
+        "framed": false,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "text-and-image": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "",
+        "image_mask": "square",
+        "image2_mask": "none",
+        "subtitle": "Visit us",
+        "title": "Our Toronto flagship store",
+        "heading_size": "h2",
+        "text": "<p>Come get cozy at our Roncesvalles flagship store and browse what's in style and in stock.</p><p>Mon—Fri, 10am—8pm<br/>Sat—Sun, 10am—9pm</p>",
+        "button_label": "View map",
+        "button_link": "https://goo.gl/maps/Vs9YGwj9DYUSLw1QA",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "testimonials": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial-1": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Couldn't be happier with the service I received from this company.</p>",
+            "image": "",
+            "author": "Leslie M.",
+            "author_info": "Toronto, ON"
+          }
+        },
+        "testimonial-2": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Really went out of their way to make me feel special as a customer, highly recommend!</p>",
+            "image": "",
+            "author": "Rachel F.",
+            "author_info": "Los Angeles, CA"
+          }
+        },
+        "testimonial-3": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Fantastic fabrics, great fit and no issues going through the laundry either!</p>",
+            "image": "",
+            "author": "Sam R.",
+            "author_info": "Brooklyn, NY"
+          }
+        },
+        "testimonial-4": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Arrived fast and beautifully boxed. They even let me model on their site :)</p>",
+            "image": "",
+            "author": "Sharon S.",
+            "author_info": "New Orleans, LA"
+          }
+        },
+        "testimonial-5": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Couldn't be happier with the service I received from this company.</p>",
+            "image": "",
+            "author": "Matt C.",
+            "author_info": "Montreal, QC"
+          }
+        }
+      },
+      "block_order": ["testimonial-1", "testimonial-2", "testimonial-3", "testimonial-4", "testimonial-5"],
+      "settings": {
+        "title": "Hear it from them",
+        "heading_size": "h2",
+        "align_text": "center",
+        "round_images": true,
+        "color_background": "#fafaf8",
+        "color_text": "#1c1d1d"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "product_recommendations_heading": "You may also like",
+        "related_count": 5,
+        "products_per_row": 5
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {
+        "recent_count": 5
+      }
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "settings": {}
+    },
+    "map": {
+      "type": "map",
+      "settings": {
+        "map_title": "Our retail store",
+        "heading_size": "h3",
+        "address": "<p>301 Front St W<br/>Toronto, Canada</p><p>Mon - Fri, 8:30am - 10:30pm<br/>Saturday, 8:30am - 10:30pm<br/>Sunday, 8:30am - 10:30pm</p>",
+        "map_address": "301 Front St W, Toronto, ON M5V 2T6",
+        "api_key": "",
+        "show_button": true,
+        "background_image": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "sub",
+    "slideshow",
+    "featured-collection-1",
+    "hotspots",
+    "text-with-icons",
+    "hero-video",
+    "countdown",
+    "featured-collection-2",
+    "background-image-text",
+    "text-and-image",
+    "testimonials",
+    "product-recommendations",
+    "recently-viewed",
+    "collection-return",
+    "map"
+  ]
+}

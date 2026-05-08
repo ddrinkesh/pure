@@ -1,0 +1,73 @@
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 3,
+            "rows_per_page": 7,
+            "mobile_flush_grid": true
+          }
+        }
+      },
+      "block_order": ["collection_description", "subcollections", "product_grid"],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": false,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_swatch_labels": true,
+        "enable_sort": true
+      }
+    },
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "15% IN Savings",
+            "heading_size": "h2",
+            "text": "Save an additional 15% on all clearance",
+            "link": "",
+            "label": "Shop now",
+            "image": "",
+            "color_tint": "#ffffff",
+            "color_tint_opacity": 0,
+            "framed": true
+          }
+        }
+      },
+      "block_order": ["banner"],
+      "settings": {
+        "full_width": false,
+        "gutter_size": 16,
+        "space_above": true,
+        "space_below": false
+      }
+    }
+  },
+  "order": ["collection-header", "main-collection", "promo-grid"]
+}

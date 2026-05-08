@@ -1,0 +1,38 @@
+{%- if block.settings.logo -%}
+  {%- style -%}
+    .footer__logo a {
+      width: {{ block.settings.desktop_logo_width}}px;
+      /* height: {{ block.settings.desktop_logo_height }}px; */
+    }
+  {%- endstyle -%}
+  <div class="footer__logo">
+    <a href="{{ routes.root_url }}">
+      {% comment %}
+        {%- assign width = block.settings.desktop_logo_height | times: block.settings.logo.aspect_ratio | times: 2 -%}
+        {%- assign height = block.settings.desktop_logo_height -%}
+        {%- capture sizes -%}{{ block.settings.desktop_logo_height | times: block.settings.logo.aspect_ratio }}px{%- endcapture -%}
+        {%- capture widths -%}{{ block.settings.desktop_logo_height | times: block.settings.logo.aspect_ratio }}, {{ block.settings.desktop_logo_height | times: block.settings.logo.aspect_ratio | times: 2 }}{%- endcapture -%}
+        {%- capture style -%}max-width: {{ block.settings.desktop_logo_height | times: block.settings.logo.aspect_ratio }}px;max-height: {{ block.settings.desktop_logo_height }}px;{%- endcapture -%}
+        {%- assign logo_alt = block.settings.logo.alt | default: shop.name -%}
+      {% endcomment %}
+      {%- assign width = block.settings.desktop_logo_width -%}
+      {%- capture sizes -%}{{ block.settings.desktop_logo_width | times: block.settings.logo.aspect_ratio }}px{%- endcapture -%}
+      {%- capture widths -%}{{ block.settings.desktop_logo_width | times: block.settings.logo.aspect_ratio }}, {{ block.settings.desktop_logo_width | times: block.settings.logo.aspect_ratio | times: 2 }}{%- endcapture -%}
+      {%- capture style -%}max-width: {{ block.settings.desktop_logo_width | times: block.settings.logo.aspect_ratio }}px;max-height: {{ block.settings.desktop_logo_width }}px;{%- endcapture -%}
+      {%- assign logo_alt = block.settings.logo.alt | default: shop.name -%}
+
+      {% comment %} img_height: height, {% endcomment %}
+      {%- render 'image-element',
+        img: block.settings.logo,
+        img_width: width,
+        sizes: sizes,
+        widths: widths,
+        style: style,
+        alt: logo_alt
+      -%}
+    </a>
+  </div>
+  {% if block.settings.content != blank %}
+    <div class="footer__content">{{ block.settings.content }}</div>
+  {% endif %}
+{%- endif -%}

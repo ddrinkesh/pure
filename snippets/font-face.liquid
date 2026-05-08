@@ -1,0 +1,87 @@
+{%- assign header_font = settings.type_header_font_family -%}
+{%- assign base_font = settings.type_base_font_family -%}
+{%- assign base_font_bold = base_font | font_modify: 'weight', '600' -%}
+{%- assign base_font_italic = base_font | font_modify: 'style', 'italic' -%}
+{%- assign base_font_bold_italic = base_font_bold | font_modify: 'style', 'italic' -%}
+
+{%- style -%}
+  {{ header_font | font_face: font_display: 'swap' }}
+  {{ base_font | font_face: font_display: 'swap' }}
+
+  {{ base_font_bold | font_face: font_display: 'swap' }}
+  {{ base_font_italic | font_face: font_display: 'swap' }}
+  {{ base_font_bold_italic | font_face: font_display: 'swap' }}
+
+  @font-face {
+    font-family: 'Fraunces';
+    src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlack.eot?v=1778224800');
+    src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlack.eot?v=1778224800?#iefix') format('embedded-opentype'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlack.woff2?v=1778224800') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlack.woff?v=1778224800') format('woff'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlack.ttf?v=1778224800') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Fraunces';
+    src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlackItalic.eot?v=1778240770');
+    src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlackItalic.eot?v=1778240770?#iefix') format('embedded-opentype'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlackItalic.woff2?v=1778240770') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlackItalic.woff?v=1778240770') format('woff'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/Fraunces-9ptBlackItalic.ttf?v=1778240770') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+    }
+
+
+  @font-face {
+    font-family: 'Inter Tight';
+    src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Bold.eot?v=1778224841');
+    src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Bold.eot?v=1778224841?#iefix') format('embedded-opentype'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Bold.woff2?v=1778224841') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Bold.woff?v=1778224841') format('woff'),
+        url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Bold.ttf?v=1778224841') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+      font-family: 'Inter Tight';
+      src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Medium.eot?v=1778224823');
+      src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Medium.eot?v=1778224823?#iefix') format('embedded-opentype'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Medium.woff2?v=1778224822') format('woff2'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Medium.woff?v=1778224822') format('woff'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Medium.ttf?v=1778224823') format('truetype');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+  }
+
+  @font-face {
+      font-family: 'Inter Tight';
+      src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Regular.eot?v=1778224814');
+      src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Regular.eot?v=1778224814?#iefix') format('embedded-opentype'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Regular.woff2?v=1778224814') format('woff2'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Regular.woff?v=1778224814') format('woff'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-Regular.ttf?v=1778224814') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+  }
+
+  @font-face {
+      font-family: 'Inter Tight';
+      src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-SemiBold.eot?v=1778224832');
+      src: url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-SemiBold.eot?v=1778224832?#iefix') format('embedded-opentype'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-SemiBold.woff2?v=1778224831') format('woff2'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-SemiBold.woff?v=1778224831') format('woff'),
+          url('https://cdn.shopify.com/s/files/1/1388/5225/files/InterTight-SemiBold.ttf?v=1778224832') format('truetype');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+  }
+{%- endstyle -%}
