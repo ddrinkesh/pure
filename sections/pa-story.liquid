@@ -1,0 +1,208 @@
+{{ 'pa-story.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign image = section.settings.image
+-%}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-story-main pa-section pa-story pa-padded">
+  <div class="pa-wrap pa-story__inner">
+    <div class="pa-story__image{% if image != blank %} pa-has-image{% endif %}">
+      {%- if image != blank -%}
+        {{ image | image_url: width: 1100 | image_tag: class: 'pa-media', loading: 'lazy', sizes: '(min-width: 900px) 40vw, 100vw' }}
+      {%- endif -%}
+    </div>
+    <div>
+      {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+      {%- if section.settings.title != blank -%}<h2>{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+      {%- if section.settings.lead != blank -%}<p class="lead">{{ section.settings.lead | escape }}</p>{%- endif -%}
+      <div>{{ section.settings.text }}</div>
+      <div class="pa-story-stats">
+        {%- for block in section.blocks -%}
+          <div {{ block.shopify_attributes }}><span class="pa-story-stat-num"><em>{{ block.settings.value | escape }}</em></span><div class="pa-story-stat-label">{{ block.settings.label | escape }}</div></div>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA story",
+  "class": "pa-story-wrapper",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Our Story"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Six thousand years [of fiber.]\nSix years of fanatic detail."
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead quote",
+      "default": "\"We started Pure Athlete because we couldn't find a sock that worked as hard as we did.\""
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>Pure Athlete was founded in 2018 by athletes and outdoor obsessives who were tired of socks that didn't last past their second wash. We sourced alpaca because it's the rarest performance fiber on earth — softer than merino, warmer than wool, and naturally moisture-wicking without a single synthetic treatment.</p><p>Every pair is knit in the United States by family-owned mills that have been making socks for three generations. We stand behind every sock with a 60-day satisfaction guarantee.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 128
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 128
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 128
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 128
+    }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Stat",
+      "settings": [
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value",
+          "default": "2018"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Founded"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA story",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "2018",
+            "label": "Founded"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "USA",
+            "label": "Made & Knit"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "60",
+            "label": "Day Returns"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

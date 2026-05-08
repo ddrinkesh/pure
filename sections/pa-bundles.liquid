@@ -1,0 +1,259 @@
+{{ 'pa-bundles.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-bundles-main pa-section pa-bundle pa-padded">
+  <div class="pa-wrap">
+    {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+    {%- if section.settings.title != blank -%}<h2 class="pa-title">{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+    {%- if section.settings.text != blank -%}<p class="pa-bundle__sub">{{ section.settings.text | escape }}</p>{%- endif -%}
+    <div class="pa-bundle-grid">
+      {%- for block in section.blocks -%}
+        <div class="pa-bundle-card{% if block.settings.featured %} featured{% endif %}" {{ block.shopify_attributes }}>
+          {%- if block.settings.tag != blank -%}<div class="pa-bundle-tag">{{ block.settings.tag | escape }}</div>{%- endif -%}
+          {%- if block.settings.kicker != blank -%}<div class="pa-bundle-qty">{{ block.settings.kicker | escape }}</div>{%- endif -%}
+          <div class="pa-bundle-name">{{ block.settings.title | escape }}</div>
+          <span class="pa-bundle-price">{{ block.settings.price | escape }}</span>
+          {%- if block.settings.compare_price != blank -%}<span class="pa-was">{{ block.settings.compare_price | escape }}</span>{%- endif -%}
+          <div class="pa-save">{{ block.settings.savings | escape }}</div>
+          {%- assign items = block.settings.items | newline_to_br | split: '<br />' -%}
+          <ul class="pa-bundle-list">
+            {%- for item in items -%}
+              {%- assign clean_item = item | strip -%}
+              {%- if clean_item != blank -%}<li>{{ clean_item }}</li>{%- endif -%}
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.button_label != blank -%}
+      <div style="margin-top:3rem;"><a href="{{ section.settings.button_link | default: '#' }}" class="pa-btn pa-btn--primary">{{ section.settings.button_label | escape }}</a></div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA bundles",
+  "class": "pa-bundles-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Bundle & Save"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Most wearers buy [three.]"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "One to wear, one to wash, one for the gym bag. Bundle and save up to 25% on the compression sock — and never run out."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Build Your Bundle →"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 112
+    }
+  ],
+  "blocks": [
+    {
+      "type": "bundle",
+      "name": "Bundle",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "featured",
+          "label": "Featured",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Tag"
+        },
+        {
+          "type": "text",
+          "id": "kicker",
+          "label": "Kicker",
+          "default": "/ Single"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "One Pair"
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price",
+          "default": "$24.97"
+        },
+        {
+          "type": "text",
+          "id": "compare_price",
+          "label": "Compare price"
+        },
+        {
+          "type": "text",
+          "id": "savings",
+          "label": "Savings text",
+          "default": "No discount applied"
+        },
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "List items",
+          "default": "1 pair · your choice of color\nFree shipping over $50\n60-day returns"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA bundles",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "bundle",
+          "settings": {
+            "kicker": "/ Single",
+            "title": "One Pair",
+            "price": "$24.97",
+            "items": "1 pair · your choice of color\nFree shipping over $50\n60-day returns"
+          }
+        },
+        {
+          "type": "bundle",
+          "settings": {
+            "featured": true,
+            "tag": "Most Popular",
+            "kicker": "/ Best Value",
+            "title": "Three-Pack",
+            "price": "$56.18",
+            "compare_price": "$74.91",
+            "savings": "Save 25% · $18.73 off",
+            "items": "3 pairs · mix and match colors\nFree priority shipping\n60-day returns\nBonus: Sock care guide"
+          }
+        },
+        {
+          "type": "bundle",
+          "settings": {
+            "kicker": "/ Subscribe",
+            "title": "Sock Subscription",
+            "price": "$19.98",
+            "compare_price": "$24.97",
+            "savings": "Save 20% every delivery",
+            "items": "1 new pair every 90 days\nSkip, swap, or cancel anytime\nFree shipping on every order"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

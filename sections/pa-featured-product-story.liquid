@@ -1,0 +1,243 @@
+{{ 'pa-featured-product-story.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign image = section.settings.image
+-%}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-featured-product-story-main pa-section pa-product pa-padded">
+  <div class="pa-wrap pa-product__inner">
+    <div class="pa-product__image{% if image != blank %} pa-has-image{% endif %}">
+      {%- if image != blank -%}
+        {{ image | image_url: width: 1100 | image_tag: class: 'pa-media', loading: 'lazy', sizes: '(min-width: 900px) 45vw, 100vw' }}
+      {%- endif -%}
+    </div>
+    <div>
+      {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+      {%- if section.settings.title != blank -%}<h2>{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+      {%- if section.settings.rating_text != blank -%}
+        <div class="pa-product__rating"><span class="pa-stars">{{ section.settings.rating_stars | escape }}</span><span>{{ section.settings.rating_text | escape }}</span></div>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}<p class="pa-product__desc">{{ section.settings.text | escape }}</p>{%- endif -%}
+      <ul class="pa-product__bullets">
+        {%- for block in section.blocks -%}
+          <li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>
+        {%- endfor -%}
+      </ul>
+      <div class="pa-price-row">
+        {%- if section.settings.price != blank -%}<span class="pa-price">{{ section.settings.price | escape }}</span>{%- endif -%}
+        {%- if section.settings.price_note != blank -%}<span>{{ section.settings.price_note | escape }}</span>{%- endif -%}
+      </div>
+      {%- if section.settings.button_label != blank -%}
+        <a href="{{ section.settings.button_link | default: '#' }}" class="pa-btn pa-btn--primary">{{ section.settings.button_label | escape }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA featured product story",
+  "class": "pa-featured-product-story-wrapper",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Best Seller · Compression"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Built for the\n[twelve-hour] shift."
+    },
+    {
+      "type": "text",
+      "id": "rating_stars",
+      "label": "Rating stars",
+      "default": "★★★★★"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Rating text",
+      "default": "4.8 · 1,200+ reviews"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "15–20 mmHg graduated compression in premium alpaca wool. Designed with nurses, teachers, travelers, and pregnant women in mind — the only compression sock that doesn't feel like medical equipment."
+    },
+    {
+      "type": "text",
+      "id": "price",
+      "label": "Price",
+      "default": "$24.97"
+    },
+    {
+      "type": "text",
+      "id": "price_note",
+      "label": "Price note",
+      "default": "Bundles from $59 (save 25%)"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Shop Compression →"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 112
+    }
+  ],
+  "blocks": [
+    {
+      "type": "bullet",
+      "name": "Bullet",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "15–20 mmHg graduated support — boosts circulation, reduces swelling"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA featured product story",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "15–20 mmHg graduated support — boosts circulation, reduces swelling"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "64% premium Andean alpaca for natural warmth and moisture control"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Reinforced heel and toe — engineered to last 500+ wears"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Made in the USA · 60-day returns"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

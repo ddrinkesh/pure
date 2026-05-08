@@ -1,0 +1,33 @@
+.pa-bundles-wrapper .pa-section{--pa-ink:#1a1612;--pa-ink-soft:#3a342d;--pa-ink-mute:#76695b;--pa-paper:#f5f1ea;--pa-paper-warm:#ede5d6;--pa-cream:#faf7f1;--pa-rust:#b54e2c;--pa-rust-deep:#8a3a1f;--pa-moss:#4a5d3a;--pa-gold:#c89b3c;--pa-line:#d9cfbe;background:var(--pa-cream);color:var(--pa-ink);font-family:var(--typeBasePrimary),var(--typeBaseFallback)}
+.pa-bundles-wrapper .pa-section *{box-sizing:border-box}
+.pa-bundles-wrapper .pa-section img{max-width:100%;display:block}
+.pa-bundles-wrapper .pa-section a{color:inherit;text-decoration:none}
+.pa-bundles-wrapper .pa-wrap{max-width:1400px;margin:0 auto;padding-left:2rem;padding-right:2rem}
+.pa-bundles-wrapper .pa-wrap--narrow{max-width:900px}
+.pa-bundles-wrapper .pa-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pa-bundles-wrapper .pa-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1.1rem 2rem;font-size:.875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:0;cursor:pointer;transition:all .25s ease;line-height:1.2}
+.pa-bundles-wrapper .pa-btn--primary{background:var(--pa-rust);color:var(--pa-cream)}
+.pa-bundles-wrapper .pa-btn--primary:hover{background:var(--pa-rust-deep);transform:translateY(-1px);box-shadow:0 8px 24px rgba(181,78,44,.25)}
+.pa-bundles-wrapper .pa-btn--secondary{background:transparent;color:var(--pa-ink);border-bottom:1px solid var(--pa-ink);padding:.6rem 0}
+.pa-bundles-wrapper .pa-eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--pa-rust);font-weight:700;margin-bottom:1rem}
+.pa-bundles-wrapper .pa-title{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:clamp(2.2rem,4vw,3.5rem);font-weight:400;line-height:1;letter-spacing:-.02em;margin:0}
+.pa-bundles-wrapper .pa-title em{font-style:italic;color:var(--pa-rust-deep)}
+.pa-bundles-wrapper .pa-lede{font-size:1rem;color:var(--pa-ink-soft);line-height:1.6;margin:0}
+.pa-bundles-wrapper .pa-section-head{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-bottom:5rem;align-items:end}
+.pa-bundles-wrapper .pa-bundle{background:var(--pa-paper-warm);text-align:center}
+.pa-bundles-wrapper .pa-bundle__sub{font-size:1.05rem;color:var(--pa-ink-soft);max-width:540px;margin:1rem auto 4rem}
+.pa-bundles-wrapper .pa-bundle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.pa-bundles-wrapper .pa-bundle-card{background:var(--pa-cream);padding:2.5rem;border-radius:4px;border:1px solid var(--pa-line);position:relative;text-align:left;transition:all .3s}
+.pa-bundles-wrapper .pa-bundle-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.08)}
+.pa-bundles-wrapper .pa-bundle-card.featured{border:2px solid var(--pa-rust)}
+.pa-bundles-wrapper .pa-bundle-tag{position:absolute;top:-12px;left:2rem;background:var(--pa-rust);color:var(--pa-cream);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;padding:.4rem .9rem;border-radius:2px;font-weight:800}
+.pa-bundles-wrapper .pa-bundle-qty{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-style:italic;font-size:.9rem;color:var(--pa-rust);margin-bottom:.5rem}
+.pa-bundles-wrapper .pa-bundle-name{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:1.6rem;font-weight:500;margin-bottom:1rem;letter-spacing:-.01em}
+.pa-bundles-wrapper .pa-bundle-price{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:1.8rem;font-weight:500}
+.pa-bundles-wrapper .pa-was{text-decoration:line-through;color:var(--pa-ink-mute);font-size:.95rem;margin-left:.6rem}
+.pa-bundles-wrapper .pa-save{font-size:.8rem;color:var(--pa-moss);font-weight:700;margin:.5rem 0 1.5rem}
+.pa-bundles-wrapper .pa-bundle-list{list-style:none;margin:1.5rem 0 0;padding:1.5rem 0 0;border-top:1px solid var(--pa-line)}
+.pa-bundles-wrapper .pa-bundle-list li{padding:.4rem 0;font-size:.85rem;color:var(--pa-ink-soft);display:flex;align-items:center;gap:.5rem}
+.pa-bundles-wrapper .pa-bundle-list li:before{content:'✓';color:var(--pa-moss);font-weight:800}
+@media(max-width:900px){.pa-bundles-wrapper .pa-wrap{padding-left:1.25rem;padding-right:1.25rem}.pa-bundles-wrapper .pa-bundle-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.pa-bundles-wrapper .pa-btn{width:100%;padding:1rem 1.25rem}}

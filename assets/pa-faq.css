@@ -1,0 +1,21 @@
+.pa-faq-wrapper .pa-section{--pa-ink:#1a1612;--pa-ink-soft:#3a342d;--pa-ink-mute:#76695b;--pa-paper:#f5f1ea;--pa-paper-warm:#ede5d6;--pa-cream:#faf7f1;--pa-rust:#b54e2c;--pa-rust-deep:#8a3a1f;--pa-moss:#4a5d3a;--pa-gold:#c89b3c;--pa-line:#d9cfbe;background:var(--pa-cream);color:var(--pa-ink);font-family:var(--typeBasePrimary),var(--typeBaseFallback)}
+.pa-faq-wrapper .pa-section *{box-sizing:border-box}
+.pa-faq-wrapper .pa-section img{max-width:100%;display:block}
+.pa-faq-wrapper .pa-section a{color:inherit;text-decoration:none}
+.pa-faq-wrapper .pa-wrap{max-width:1400px;margin:0 auto;padding-left:2rem;padding-right:2rem}
+.pa-faq-wrapper .pa-wrap--narrow{max-width:900px}
+.pa-faq-wrapper .pa-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pa-faq-wrapper .pa-eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--pa-rust);font-weight:700;margin-bottom:1rem}
+.pa-faq-wrapper .pa-title{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:clamp(2.2rem,4vw,3.5rem);font-weight:400;line-height:1;letter-spacing:-.02em;margin:0}
+.pa-faq-wrapper .pa-title em{font-style:italic;color:var(--pa-rust-deep)}
+.pa-faq-wrapper .pa-lede{font-size:1rem;color:var(--pa-ink-soft);line-height:1.6;margin:0}
+.pa-faq-wrapper .pa-section-head{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-bottom:5rem;align-items:end}
+.pa-faq-wrapper .pa-faq__header{text-align:center;margin-bottom:4rem}
+.pa-faq-wrapper .pa-faq-list{border-top:1px solid var(--pa-line)}
+.pa-faq-wrapper .pa-faq-item{border-bottom:1px solid var(--pa-line)}
+.pa-faq-wrapper .pa-faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.8rem 0;cursor:pointer;font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:1.2rem;font-weight:500;background:transparent;border:0;color:var(--pa-ink);text-align:left}
+.pa-faq-wrapper .pa-faq-q:after{content:'+';font-family:var(--typeBasePrimary),var(--typeBaseFallback);font-size:1.5rem;font-weight:300;color:var(--pa-rust)}
+.pa-faq-wrapper .pa-faq-item.is-open .pa-faq-q:after{content:'−'}
+.pa-faq-wrapper .pa-faq-a{display:none;padding-bottom:1.8rem;font-size:.95rem;color:var(--pa-ink-soft);line-height:1.65;max-width:700px}
+.pa-faq-wrapper .pa-faq-item.is-open .pa-faq-a{display:block}
+@media(max-width:900px){.pa-faq-wrapper .pa-wrap{padding-left:1.25rem;padding-right:1.25rem}}

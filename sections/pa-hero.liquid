@@ -1,0 +1,276 @@
+{{ 'pa-hero.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign hero_image = section.settings.image
+-%}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-hero-main pa-section pa-hero">
+  <div class="pa-wrap pa-hero__inner">
+    <div>
+      {%- if section.settings.eyebrow != blank -%}
+        <div class="pa-hero__eyebrow">{{ section.settings.eyebrow | escape }}</div>
+      {%- endif -%}
+      {%- if section.settings.title != blank -%}
+        <h1>{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h1>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <p class="pa-hero__sub">{{ section.settings.text | escape }}</p>
+      {%- endif -%}
+      <div class="pa-hero__ctas">
+        {%- if section.settings.primary_label != blank -%}
+          <a href="{{ section.settings.primary_link | default: '#' }}" class="pa-btn pa-btn--primary">{{ section.settings.primary_label | escape }}</a>
+        {%- endif -%}
+        {%- if section.settings.secondary_label != blank -%}
+          <a href="{{ section.settings.secondary_link | default: '#' }}" class="pa-btn pa-btn--secondary">{{ section.settings.secondary_label | escape }}</a>
+        {%- endif -%}
+      </div>
+      <div class="pa-trust">
+        {%- if section.settings.rating_text != blank -%}
+          <div class="pa-trust__item"><span class="pa-stars">{{ section.settings.rating_stars | escape }}</span><span>{{ section.settings.rating_text | escape }}</span></div>
+        {%- endif -%}
+        {%- for block in section.blocks -%}
+          <div class="pa-trust__item" {{ block.shopify_attributes }}>✦ {{ block.settings.text | escape }}</div>
+        {%- endfor -%}
+      </div>
+    </div>
+    <div class="pa-hero__visual{% if hero_image != blank %} pa-has-image{% endif %}">
+      {%- if hero_image != blank -%}
+        {{ hero_image | image_url: width: 1200 | image_tag: class: 'pa-media', loading: 'eager', sizes: '(min-width: 900px) 45vw, 100vw' }}
+      {%- endif -%}
+      {%- if section.settings.badge_middle != blank -%}
+        <div class="pa-badge"><small>{{ section.settings.badge_top | escape }}</small><strong>{{ section.settings.badge_middle | escape }}</strong><small>{{ section.settings.badge_bottom | escape }}</small></div>
+      {%- endif -%}
+      {%- if section.settings.tag_heading != blank or section.settings.tag_text != blank -%}
+        <div class="pa-hero__tag">
+          {%- if section.settings.tag_heading != blank -%}<div class="pa-hero__tag-label">{{ section.settings.tag_heading | escape }}</div>{%- endif -%}
+          {{ section.settings.tag_text | escape | newline_to_br }}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA hero",
+  "class": "pa-hero-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Made in the USA · Andean Alpaca"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Socks [worth]\nthe [distance.]"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Premium alpaca compression, ski, and running socks engineered for people who spend their day on their feet — athletes, travelers, professionals, and everyone in between."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "primary_label",
+      "label": "Primary button label",
+      "default": "Shop Compression →"
+    },
+    {
+      "type": "url",
+      "id": "primary_link",
+      "label": "Primary button link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_label",
+      "label": "Secondary button label",
+      "default": "The Alpaca Difference"
+    },
+    {
+      "type": "url",
+      "id": "secondary_link",
+      "label": "Secondary button link"
+    },
+    {
+      "type": "text",
+      "id": "rating_stars",
+      "label": "Rating stars",
+      "default": "★★★★★"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Rating text",
+      "default": "4.8 · 1,200+ reviews"
+    },
+    {
+      "type": "text",
+      "id": "badge_top",
+      "label": "Badge top",
+      "default": "Since"
+    },
+    {
+      "type": "text",
+      "id": "badge_middle",
+      "label": "Badge middle",
+      "default": "2018"
+    },
+    {
+      "type": "text",
+      "id": "badge_bottom",
+      "label": "Badge bottom",
+      "default": "USA"
+    },
+    {
+      "type": "text",
+      "id": "tag_heading",
+      "label": "Tag heading",
+      "default": "Compression Sock"
+    },
+    {
+      "type": "textarea",
+      "id": "tag_text",
+      "label": "Tag text",
+      "default": "15-20 mmHg graduated support\n64% Andean Alpaca · From $19.97"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 96
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 96
+    }
+  ],
+  "blocks": [
+    {
+      "type": "trust_item",
+      "name": "Trust item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Made in USA"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA hero",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "trust_item",
+          "settings": {
+            "text": "Made in USA"
+          }
+        },
+        {
+          "type": "trust_item",
+          "settings": {
+            "text": "60-Day Returns"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

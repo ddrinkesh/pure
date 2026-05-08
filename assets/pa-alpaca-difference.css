@@ -1,0 +1,27 @@
+.pa-alpaca-difference-wrapper .pa-section{--pa-ink:#1a1612;--pa-ink-soft:#3a342d;--pa-ink-mute:#76695b;--pa-paper:#f5f1ea;--pa-paper-warm:#ede5d6;--pa-cream:#faf7f1;--pa-rust:#b54e2c;--pa-rust-deep:#8a3a1f;--pa-moss:#4a5d3a;--pa-gold:#c89b3c;--pa-line:#d9cfbe;background:var(--pa-cream);color:var(--pa-ink);font-family:var(--typeBasePrimary),var(--typeBaseFallback)}
+.pa-alpaca-difference-wrapper .pa-section *{box-sizing:border-box}
+.pa-alpaca-difference-wrapper .pa-section img{max-width:100%;display:block}
+.pa-alpaca-difference-wrapper .pa-section a{color:inherit;text-decoration:none}
+.pa-alpaca-difference-wrapper .pa-wrap{max-width:1400px;margin:0 auto;padding-left:2rem;padding-right:2rem}
+.pa-alpaca-difference-wrapper .pa-wrap--narrow{max-width:900px}
+.pa-alpaca-difference-wrapper .pa-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pa-alpaca-difference-wrapper .pa-eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--pa-rust);font-weight:700;margin-bottom:1rem}
+.pa-alpaca-difference-wrapper .pa-title{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:clamp(2.2rem,4vw,3.5rem);font-weight:400;line-height:1;letter-spacing:-.02em;margin:0}
+.pa-alpaca-difference-wrapper .pa-title em{font-style:italic;color:var(--pa-rust-deep)}
+.pa-alpaca-difference-wrapper .pa-lede{font-size:1rem;color:var(--pa-ink-soft);line-height:1.6;margin:0}
+.pa-alpaca-difference-wrapper .pa-section-head{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-bottom:5rem;align-items:end}
+.pa-alpaca-difference-wrapper .pa-card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.pa-alpaca-difference-wrapper .pa-alpaca-card{background:var(--pa-paper);padding:2.5rem 2rem;border-radius:2px;min-height:320px;display:flex;flex-direction:column;border:1px solid var(--pa-line);transition:all .3s}
+.pa-alpaca-difference-wrapper .pa-alpaca-card:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.08)}
+.pa-alpaca-difference-wrapper .pa-card-num{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-style:italic;font-size:.875rem;color:var(--pa-rust);margin-bottom:1.5rem}
+.pa-alpaca-difference-wrapper .pa-card-icon{width:56px;height:56px;margin-bottom:1.5rem;background:var(--pa-cream);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-style:italic;font-size:1.5rem;color:var(--pa-rust-deep);border:1px solid var(--pa-line)}
+.pa-alpaca-difference-wrapper .pa-alpaca-card h3{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:1.4rem;font-weight:500;margin:0 0 .8rem;letter-spacing:-.01em;line-height:1.15}
+.pa-alpaca-difference-wrapper .pa-alpaca-card p{font-size:.9rem;color:var(--pa-ink-soft);line-height:1.55;margin:auto 0 0}
+.pa-alpaca-difference-wrapper .pa-compare{margin-top:5rem;background:var(--pa-ink);color:var(--pa-cream);padding:4rem 3rem;border-radius:4px;position:relative;overflow:hidden}
+.pa-alpaca-difference-wrapper .pa-compare__grid{display:grid;grid-template-columns:1.5fr 1fr 1fr}
+.pa-alpaca-difference-wrapper .pa-compare__grid>div{padding:1.2rem 1.5rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.pa-alpaca-difference-wrapper .pa-compare .head{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:1.25rem;font-style:italic;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:1.5rem}
+.pa-alpaca-difference-wrapper .pa-compare .alpaca{background:rgba(181,78,44,.12);font-weight:600}
+.pa-alpaca-difference-wrapper .pa-compare .label{color:rgba(245,241,234,.6);font-size:.875rem}
+@media(max-width:900px){.pa-alpaca-difference-wrapper .pa-wrap{padding-left:1.25rem;padding-right:1.25rem}.pa-alpaca-difference-wrapper .pa-section-head{grid-template-columns:1fr;gap:3rem}.pa-alpaca-difference-wrapper .pa-card-grid{grid-template-columns:repeat(2,1fr)}.pa-alpaca-difference-wrapper .pa-compare{padding:2rem 1rem;overflow-x:auto}.pa-alpaca-difference-wrapper .pa-compare__grid{min-width:650px}}
+@media(max-width:560px){.pa-alpaca-difference-wrapper .pa-card-grid{grid-template-columns:1fr}}

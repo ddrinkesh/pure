@@ -1,0 +1,317 @@
+{{ 'pa-alpaca-difference.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-alpaca-difference-main pa-section pa-padded">
+  <div class="pa-wrap">
+    <div class="pa-section-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+        {%- if section.settings.title != blank -%}<h2 class="pa-title">{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+      </div>
+      {%- if section.settings.text != blank -%}<p class="pa-lede">{{ section.settings.text | escape }}</p>{%- endif -%}
+    </div>
+    <div class="pa-card-grid">
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'benefit' -%}
+          <div class="pa-alpaca-card" {{ block.shopify_attributes }}>
+            <div class="pa-card-num">{{ block.settings.number | escape }}</div>
+            <div class="pa-card-icon">{{ block.settings.icon | escape }}</div>
+            <h3>{{ block.settings.title | escape }}</h3>
+            <p>{{ block.settings.text | escape }}</p>
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.show_comparison -%}
+      <div class="pa-compare">
+        <div class="pa-compare__grid">
+          <div class="head label">Feature</div><div class="head alpaca">{{ section.settings.comparison_col_1 | escape }}</div><div class="head">{{ section.settings.comparison_col_2 | escape }}</div>
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'comparison' -%}
+              <div class="label" {{ block.shopify_attributes }}>{{ block.settings.feature | escape }}</div><div class="alpaca">{{ block.settings.alpaca | escape }}</div><div>{{ block.settings.merino | escape }}</div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA alpaca difference",
+  "class": "pa-alpaca-difference-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "The Alpaca Difference"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Why we ditched [merino]\nfor something rarer."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Alpaca fiber has been worn in the Andes for 6,000 years for a reason. It's hollow at the core — making it warmer, lighter, and more breathable than merino wool. Naturally hypoallergenic. Antimicrobial. And softer than cashmere on day one."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_comparison",
+      "label": "Show comparison table",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "comparison_col_1",
+      "label": "Comparison column 1",
+      "default": "Pure Alpaca"
+    },
+    {
+      "type": "text",
+      "id": "comparison_col_2",
+      "label": "Comparison column 2",
+      "default": "Merino Wool"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 112
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number",
+          "default": "01"
+        },
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Icon letter",
+          "default": "W"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Warmer per gram"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Hollow alpaca fibers trap more air than any other natural wool — keeping you warmer without the bulk."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "name": "Comparison row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature",
+          "label": "Feature",
+          "default": "Warmth-to-weight"
+        },
+        {
+          "type": "text",
+          "id": "alpaca",
+          "label": "Pure Alpaca",
+          "default": "3x warmer"
+        },
+        {
+          "type": "text",
+          "id": "merino",
+          "label": "Merino Wool",
+          "default": "Standard"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA alpaca difference",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "number": "01",
+            "icon": "W",
+            "title": "Warmer per gram",
+            "text": "Hollow alpaca fibers trap more air than any other natural wool — keeping you 30% warmer than merino at the same weight, without the bulk."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "number": "02",
+            "icon": "M",
+            "title": "Moves moisture",
+            "text": "Wicks sweat away from skin and dries 5x faster than cotton. Your feet stay dry on a 12-hour shift, a long flight, or a 20-mile run."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "number": "03",
+            "icon": "N",
+            "title": "No itch, ever",
+            "text": "Alpaca contains no lanolin and has a smoother fiber surface than merino — making it naturally hypoallergenic, even on sensitive skin."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "number": "04",
+            "icon": "A",
+            "title": "Antimicrobial",
+            "text": "Naturally resists odor-causing bacteria. Wear them all day. Re-wear them tomorrow. Your nose won't know."
+          }
+        },
+        {
+          "type": "comparison",
+          "settings": {
+            "feature": "Warmth-to-weight",
+            "alpaca": "3x warmer",
+            "merino": "Standard"
+          }
+        },
+        {
+          "type": "comparison",
+          "settings": {
+            "feature": "Hypoallergenic",
+            "alpaca": "✓ Lanolin-free",
+            "merino": "Contains lanolin"
+          }
+        },
+        {
+          "type": "comparison",
+          "settings": {
+            "feature": "Moisture-wicking",
+            "alpaca": "✓ 5x faster drying",
+            "merino": "Standard"
+          }
+        },
+        {
+          "type": "comparison",
+          "settings": {
+            "feature": "Itch-free",
+            "alpaca": "✓",
+            "merino": "Often itchy"
+          }
+        },
+        {
+          "type": "comparison",
+          "settings": {
+            "feature": "Sustainability",
+            "alpaca": "✓ Low water · No chemicals",
+            "merino": "High water use"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

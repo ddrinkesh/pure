@@ -1,0 +1,16 @@
+.pa-footer-cta-wrapper .pa-section{--pa-ink:#1a1612;--pa-ink-soft:#3a342d;--pa-ink-mute:#76695b;--pa-paper:#f5f1ea;--pa-paper-warm:#ede5d6;--pa-cream:#faf7f1;--pa-rust:#b54e2c;--pa-rust-deep:#8a3a1f;--pa-moss:#4a5d3a;--pa-gold:#c89b3c;--pa-line:#d9cfbe;background:var(--pa-cream);color:var(--pa-ink);font-family:var(--typeBasePrimary),var(--typeBaseFallback)}
+.pa-footer-cta-wrapper .pa-section *{box-sizing:border-box}
+.pa-footer-cta-wrapper .pa-section img{max-width:100%;display:block}
+.pa-footer-cta-wrapper .pa-section a{color:inherit;text-decoration:none}
+.pa-footer-cta-wrapper .pa-wrap{max-width:1400px;margin:0 auto;padding-left:2rem;padding-right:2rem}
+.pa-footer-cta-wrapper .pa-wrap--narrow{max-width:900px}
+.pa-footer-cta-wrapper .pa-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pa-footer-cta-wrapper .pa-footer-cta{background:var(--pa-rust-deep);color:var(--pa-cream);text-align:center;position:relative;overflow:hidden}
+.pa-footer-cta-wrapper .pa-footer-cta:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.08),transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(0,0,0,.15),transparent 60%)}
+.pa-footer-cta-wrapper .pa-footer-cta__inner{max-width:700px;margin:0 auto;position:relative;padding:0 2rem}
+.pa-footer-cta-wrapper .pa-footer-cta h2{font-family:var(--typeHeaderPrimary),var(--typeHeaderFallback);font-size:clamp(2.2rem,4vw,3.2rem);font-weight:400;letter-spacing:-.02em;line-height:1.05;margin:0 0 1.5rem}
+.pa-footer-cta-wrapper .pa-footer-cta h2 em{font-style:italic}
+.pa-footer-cta-wrapper .pa-footer-cta p{font-size:1.05rem;margin:0 0 2.5rem;opacity:.9}
+.pa-footer-cta-wrapper .pa-footer-cta .pa-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1.1rem 2rem;font-size:.875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:0;cursor:pointer;transition:all .25s ease;line-height:1.2;background:var(--pa-cream);color:var(--pa-ink)}
+.pa-footer-cta-wrapper .pa-footer-cta .pa-btn:hover{background:var(--pa-ink);color:var(--pa-cream)}
+@media(max-width:560px){.pa-footer-cta-wrapper .pa-footer-cta .pa-btn{width:100%;padding:1rem 1.25rem}}

@@ -1,0 +1,261 @@
+{{ 'pa-activity-grid.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-activity-grid-main pa-section pa-padded">
+  <div class="pa-wrap">
+    <div class="pa-section-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+        {%- if section.settings.title != blank -%}<h2 class="pa-title">{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+      </div>
+      {%- if section.settings.text != blank -%}<p class="pa-lede">{{ section.settings.text | escape }}</p>{%- endif -%}
+    </div>
+    <div class="pa-collection-grid">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign bg = block.settings.background_color
+          assign bg_2 = block.settings.background_color_2
+          assign collection = block.settings.collection
+          assign link = block.settings.link
+          if link == blank and collection != blank
+            assign link = collection.url
+          endif
+        -%}
+        <a class="pa-coll-card" href="{{ link | default: '#' }}" {{ block.shopify_attributes }}>
+          <div class="pa-coll-bg" style="--pa-card-bg: linear-gradient(135deg, {{ bg }}, {{ bg_2 }});">
+            {%- if block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 900 | image_tag: class: 'pa-media', loading: 'lazy', sizes: '(min-width: 900px) 40vw, 100vw' }}
+            {%- endif -%}
+          </div>
+          <div class="pa-coll-arrow">→</div>
+          <div class="pa-coll-content">
+            <div class="pa-coll-num">/ {{ forloop.index | prepend: '0' | slice: -2, 2 }}</div>
+            <h3>{{ block.settings.title | default: collection.title | escape }}</h3>
+            {%- if block.settings.text != blank -%}<p>{{ block.settings.text | escape }}</p>{%- endif -%}
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA activity grid",
+  "class": "pa-activity-grid-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Shop By Activity"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "For every [step]\nof the day."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "From the trail to the trauma bay, we make a sock for it. Three premium fiber blends, one obsession with how socks actually feel after hour ten."
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 112
+    }
+  ],
+  "blocks": [
+    {
+      "type": "activity",
+      "name": "Activity",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Custom link"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Compression"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "15–20 mmHg support for nurses, travelers, pregnancy, and recovery"
+        },
+        {
+          "type": "color",
+          "id": "background_color",
+          "label": "Background color 1",
+          "default": "#5a6b48"
+        },
+        {
+          "type": "color",
+          "id": "background_color_2",
+          "label": "Background color 2",
+          "default": "#2d3a23"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA activity grid",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "activity",
+          "settings": {
+            "title": "Compression",
+            "text": "15–20 mmHg support for nurses, travelers, pregnancy, and recovery",
+            "background_color": "#5a6b48",
+            "background_color_2": "#2d3a23"
+          }
+        },
+        {
+          "type": "activity",
+          "settings": {
+            "title": "Ski & Snowboard",
+            "text": "Padded, warm, dry — built for the mountain",
+            "background_color": "#8b9bb4",
+            "background_color_2": "#3a4a63"
+          }
+        },
+        {
+          "type": "activity",
+          "settings": {
+            "title": "Running",
+            "text": "Lightweight, anti-blister, made for miles",
+            "background_color": "#c47556",
+            "background_color_2": "#6b3320"
+          }
+        },
+        {
+          "type": "activity",
+          "settings": {
+            "title": "Hiking",
+            "text": "Cushioned for trail · all-day comfort",
+            "background_color": "#b89a6f",
+            "background_color_2": "#5a4530"
+          }
+        },
+        {
+          "type": "activity",
+          "settings": {
+            "title": "Everyday",
+            "text": "The sock you'll reach for on Tuesdays",
+            "background_color": "#4a4a4a",
+            "background_color_2": "#1a1a1a"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

@@ -1,0 +1,210 @@
+{{ 'pa-faq.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-faq-main pa-section pa-padded">
+  <div class="pa-wrap pa-wrap--narrow">
+    <div class="pa-faq__header">
+      {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+      {%- if section.settings.title != blank -%}<h2 class="pa-title">{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+    </div>
+    <div class="pa-faq-list">
+      {%- for block in section.blocks -%}
+        <div class="pa-faq-item{% if forloop.first and section.settings.open_first %} is-open{% endif %}" {{ block.shopify_attributes }}>
+          <button class="pa-faq-q" type="button" aria-expanded="{% if forloop.first and section.settings.open_first %}true{% else %}false{% endif %}">{{ block.settings.question | escape }}</button>
+          <div class="pa-faq-a">{{ block.settings.answer }}</div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var section = document.currentScript.previousElementSibling;
+    if (!section) return;
+    section.querySelectorAll('.pa-faq-q').forEach(function(button) {
+      button.addEventListener('click', function() {
+        var item = button.closest('.pa-faq-item');
+        var isOpen = item.classList.toggle('is-open');
+        button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "PA FAQ",
+  "class": "pa-faq-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Common Questions"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Everything you [wanted] to ask."
+    },
+    {
+      "type": "checkbox",
+      "id": "open_first",
+      "label": "Open first question",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 112
+    }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "What's the difference between alpaca and merino wool?"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer",
+          "default": "<p>Alpaca fiber is hollow, which means it traps more air and is naturally warmer per gram than merino. It's also lanolin-free, softer on the skin, and dries roughly 5x faster than cotton.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA FAQ",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "question",
+          "settings": {
+            "question": "What's the difference between alpaca and merino wool?",
+            "answer": "<p>Alpaca fiber is hollow, which means it traps more air and is naturally warmer per gram than merino. It's also lanolin-free, softer on the skin, and dries roughly 5x faster than cotton.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does 15-20 mmHg compression feel? Is it strong?",
+            "answer": "<p>15–20 mmHg is the most common compression range — strong enough to boost circulation and reduce swelling, gentle enough for daily wear without a prescription.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Are these really machine washable?",
+            "answer": "<p>Yes — machine wash cold, hang dry. Alpaca is naturally antimicrobial, so most wearers can re-wear them more times between washes than synthetic socks.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What's your return policy?",
+            "answer": "<p>We offer 60-day returns on all orders. If you're not satisfied for any reason, send them back within 60 days for a full refund.</p>"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  },
+  "tag": "section"
+}
+{% endschema %}

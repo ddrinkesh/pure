@@ -1,1 +1,480 @@
-{"sections":{"slideshow":{"type":"slideshow","blocks":{"image-1":{"type":"image","settings":{"top_subheading":"EVERY THREAD","title":"TELLS A STORY","title_size":100,"subheading":"","link":"","link_text":"Shop Collection","link_2":"","link_text_2":"","color_accent":"#2a2a28","text_align":"vertical-center horizontal-center","parallax_direction":"top","overlay_opacity":0}},"image-2":{"type":"image","settings":{"top_subheading":"WHERE QUALITY","title":"MEETS COMFORT","title_size":80,"subheading":"Premium essentials in six new colorways","link":"","link_text":"Explore Now","link_2":"","link_text_2":"","color_accent":"#2a2a28","text_align":"vertical-center horizontal-center","parallax_direction":"top","overlay_opacity":6}},"image-3":{"type":"image","settings":{"top_subheading":"Season 2024","title":"COZY UP IN STYLE","title_size":62,"subheading":"Discover our latest collection of elevated comfort wear","link":"","link_text":"Shop Tops","link_2":"","link_text_2":"View All","color_accent":"#2a2a28","text_align":"vertical-center horizontal-center","parallax_direction":"top","overlay_opacity":18}}},"block_order":["image-1","image-2","image-3"],"settings":{"section_height":"100vh","mobile_height":"100vh","parallax":true,"style":"minimal","autoplay":true,"autoplay_speed":6}},"featured-collection":{"type":"featured-collection","settings":{"title":"New Arrivals — Toques","heading_size":"h2","home_featured_products":"hats","per_row":4,"rows":1,"mobile_scrollable":true,"view_all":false,"divider":false}},"shoppable-hero":{"type":"shoppable-hero","blocks":{"hotspot-1":{"type":"hotspot","settings":{"product":"alexis-journey-card-party-mountain-paper-co","vertical_position":10,"horizontal_position":77,"vertical_position_mobile":35,"horizontal_position_mobile":55}},"hotspot-2":{"type":"hotspot","settings":{"product":"blazer-heavy-velvet-twill-brown","vertical_position":70,"horizontal_position":75,"vertical_position_mobile":55,"horizontal_position_mobile":75}}},"block_order":["hotspot-1","hotspot-2"],"name":"t:kit.labels.shoppable_hero","settings":{"text_protection":20,"preheading":"Shop the look","heading":"Made to go together","heading_size":"lg","text":"Pieces that elevate each other, no matter how you style them. Designed to feel effortless every time.","button_label":"Shop now","button_link":"","color_accent":"rgba(0,0,0,0)","text_alignment":"left","text_position":"center-left","hotspot_style":"bag","hotspot_color":"#876c63"}},"promo-grid-2":{"type":"promo-grid","blocks":{"advanced-1":{"type":"advanced","settings":{"subheading":"","heading":"Elevated Comfort","heading_size":"h2","textarea":"","cta_text1":"Explore","cta_link1":"","cta_text2":"","cta_link2":"","video_url":"","width":"50","height":600,"text_align":"vertical-bottom horizontal-left","color_accent":"#2a2a28","boxed":false,"framed":false}},"advanced-2":{"type":"advanced","settings":{"subheading":"","heading":"Premium Flannel","heading_size":"h2","textarea":"Shop comfy winter essentials","cta_text1":"Shop Now","cta_link1":"","cta_text2":"","cta_link2":"","video_url":"","width":"50","height":800,"text_align":"vertical-center horizontal-center","color_accent":"#2a2a28","boxed":false,"framed":false}}},"block_order":["advanced-1","advanced-2"],"settings":{"full_width":true,"gutter_size":20,"space_above":true,"space_below":true}},"featured-collections":{"type":"featured-collections","blocks":{"collection-1":{"type":"collection","settings":{"collection":"t-shirts","title":"","focal_point":"center center"}},"collection-2":{"type":"collection","settings":{"collection":"jackets","title":"","focal_point":"center center"}},"collection-3":{"type":"collection","settings":{"collection":"sweatshirt","title":"","focal_point":"center center"}}},"block_order":["collection-1","collection-2","collection-3"],"settings":{"title":"Shop by Category","heading_size":"h2","divider":false,"per_row":5}},"promo-grid":{"type":"promo-grid","blocks":{"advanced-1":{"type":"advanced","settings":{"subheading":"Iconic Basics","heading":"The Original","heading_size":"h2","textarea":"Timeless pieces that define your wardrobe.","cta_text1":"Discover","cta_link1":"","cta_text2":"","cta_link2":"","video_url":"","width":"50","height":540,"text_align":"vertical-center horizontal-center","color_accent":"#2a2a28","boxed":false,"framed":false}},"advanced-2":{"type":"advanced","settings":{"subheading":"Premium Denim","heading":"Crafted Quality","heading_size":"h2","textarea":"Expertly made denim for the discerning customer.","cta_text1":"Shop Now","cta_link1":"","cta_text2":"","cta_link2":"","video_url":"","width":"50","height":540,"text_align":"vertical-bottom horizontal-right","color_accent":"#2a2a28","boxed":false,"framed":false}},"advanced-3":{"type":"advanced","settings":{"subheading":"Visit Us","heading":"Experience Our Store","heading_size":"h2","textarea":"337 Roncesvalles Ave, Toronto","cta_text1":"Get Directions","cta_link1":"","cta_text2":"","cta_link2":"","video_url":"","width":"100","height":340,"text_align":"vertical-bottom horizontal-left","color_accent":"#2a2a28","boxed":false,"framed":false}}},"block_order":["advanced-1","advanced-2","advanced-3"],"settings":{"full_width":true,"gutter_size":24,"space_above":true,"space_below":true}},"logo-list":{"type":"logo-list","blocks":{"logo-1":{"type":"logo_image","settings":{"link":""}},"logo-2":{"type":"logo_image","settings":{"link":""}},"logo-3":{"type":"logo_image","settings":{"link":""}},"logo-4":{"type":"logo_image","settings":{"link":""}},"logo-5":{"type":"logo_image","settings":{"link":""}}},"block_order":["logo-1","logo-2","logo-3","logo-4","logo-5"],"settings":{"title":"As featured in","heading_size":"h2","logo_opacity":66,"divider":false}},"hotspots":{"type":"hotspots","blocks":{"product-1":{"type":"product","settings":{"featured_product":"bear-pocket-tee-black","vertical":57,"horizontal":76}},"product-2":{"type":"product","settings":{"featured_product":"blazer-heavy-velvet-twill-brown","vertical":44,"horizontal":61}},"product-3":{"type":"product","settings":{"featured_product":"slim-chino-10oz-denim-indigo","vertical":90,"horizontal":63}}},"block_order":["product-1","product-2","product-3"],"settings":{"title":"Shop the look","heading_size":"h2","heading_position":"left","indent_image":false,"image_position":"right","hotspot_style":"dot","hotspot_color":"#100f0f"}},"background-image-text":{"type":"background-image-text","settings":{"subtitle":"Timeless Craftsmanship","title":"Wildwood Essentials","heading_size":"h2","text":"<p>Fierce elegance is about authenticity, refinement, and grace. It's a powerful presence with sophisticated style that creates a commanding aesthetic. Our Wildwood collection embodies timeless craftsmanship and modern sensibility.<\/p>","button_label":"Explore Collection","button_link":"","layout":"left","height":750,"framed":false,"parallax":true,"parallax_direction":"top"}},"featured-collections-2":{"type":"featured-collections","blocks":{"collection-1":{"type":"collection","settings":{"collection":"hats","title":"","focal_point":"center center"}},"collection-2":{"type":"collection","settings":{"collection":"sweatpants","title":"","focal_point":"center center"}},"collection-3":{"type":"collection","settings":{"collection":"jackets","title":"","focal_point":"center center"}},"collection-4":{"type":"collection","settings":{"collection":"homegoods","title":"","focal_point":"center center"}}},"block_order":["collection-1","collection-2","collection-3","collection-4"],"settings":{"title":"Shop Categories","heading_size":"h2","divider":false,"per_row":4}},"promo-grid-3":{"type":"promo-grid","blocks":{"product-1":{"type":"product","settings":{"product":"naked-famous-crewneck-heavyweight-terry-black","subheading":"It's back","heading":"The 5-panel Hat","heading_size":"h2","textarea":"Back in time to save the day. Now available in our signature forest green.","link_label":"View colors","label":"New","enable_price":true,"width":"100","color_tint":"#362119","color_tint_opacity":0,"framed":false}}},"block_order":["product-1"],"settings":{"full_width":true,"gutter_size":27,"space_above":true,"space_below":false}},"featured-collection-2":{"type":"featured-collection","settings":{"title":"Shop SWEATSHIRTS","heading_size":"h2","home_featured_products":"sweatshirt","per_row":4,"rows":1,"mobile_scrollable":true,"view_all":true,"divider":false}},"countdown":{"type":"countdown","blocks":{"content":{"type":"content","settings":{"heading":"Black Friday Sale","heading_size":"h1","text":"<p>Only this weekend get an additional 30% Off all Fall & Winter collections. <\/p>","content_alignment":"left"}},"button":{"type":"button","disabled":true,"settings":{"button_link":"","button":"Shop Collection","button_style":"solid"}},"timer":{"type":"timer","settings":{"year":2026,"month":"01","day":"1","hour":"03","minute":"00","hide_timer":false,"text":""}}},"block_order":["content","button","timer"],"settings":{"layout":"banner","full_width":false,"text_color":"#100d0d","background_color":"#c7b8a1","overlay_color":"#000000","overlay_opacity":56}},"promo-grid-4":{"type":"promo-grid","blocks":{"image-1":{"type":"image","settings":{"link":"","width":"33"}},"image-2":{"type":"image","settings":{"link":"","width":"33"}},"image-3":{"type":"image","settings":{"link":"","width":"33"}},"image-4":{"type":"image","settings":{"link":"","width":"33"}},"image-5":{"type":"image","settings":{"link":"","width":"33"}},"image-6":{"type":"image","settings":{"link":"","width":"33"}}},"block_order":["image-1","image-2","image-3","image-4","image-5","image-6"],"settings":{"full_width":false,"gutter_size":20,"space_above":false,"space_below":false}},"faq_p8J8zr":{"type":"faq","blocks":{"question_fp4jUY":{"type":"question","settings":{"title":"What's the difference between alpaca and merino wool","text":"<p>Alpaca fiber is hollow, which means it traps more air and is naturally warmer per gram than merino. It's also lanolin-free (so completely hypoallergenic), softer on the skin, and dries roughly 5x faster than cotton. Most people who switch from merino don't go back.<\/p>"}},"question_YGFkxA":{"type":"question","settings":{"title":"How does 15-20 mmHg compression feel? Is it strong?","text":"<p>15–20 mmHg is the most common compression range — strong enough to boost circulation and reduce swelling, gentle enough for daily wear without a prescription. Most wearers describe it as \"supportive but not tight.\"<\/p>"}},"question_iC9JaA":{"type":"question","settings":{"title":"Are these really machine washable?","text":"<p>Yes — machine wash cold, hang dry. Alpaca is naturally antimicrobial, so most wearers find they can re-wear them more times between washes than synthetic socks.<\/p>"}},"question_nMmfxY":{"type":"question","settings":{"title":"What's your return policy?","text":"<p>We offer 60-day returns on all orders. If you're not satisfied for any reason — fit, feel, color, anything — send them back within 60 days for a full refund. No questions asked.<\/p>"}},"question_HKrEND":{"type":"question","settings":{"title":"Is alpaca farming actually sustainable?","text":"<p>Alpacas are one of the lowest-impact fiber animals on the planet. They drink a fraction of the water sheep do, their soft padded feet don't damage soil, and their fleece is harvested by shearing — never harming the animal.<\/p>"}}},"block_order":["question_fp4jUY","question_YGFkxA","question_iC9JaA","question_nMmfxY","question_HKrEND"],"name":"t:sections.faq.presets.faq.name","settings":{"title":"Everything you [wanted] to ask.","heading_size":"h2"}}},"order":["slideshow","featured-collection","shoppable-hero","promo-grid-2","featured-collections","promo-grid","logo-list","hotspots","background-image-text","featured-collections-2","promo-grid-3","featured-collection-2","countdown","promo-grid-4","faq_p8J8zr"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "pa_hero_wYz96M": {
+      "type": "pa-hero",
+      "blocks": {
+        "trust_item_w4Bxhf": {
+          "type": "trust_item",
+          "settings": {
+            "text": "Made in USA"
+          }
+        },
+        "trust_item_FcBLj9": {
+          "type": "trust_item",
+          "settings": {
+            "text": "60-Day Returns"
+          }
+        }
+      },
+      "block_order": [
+        "trust_item_w4Bxhf",
+        "trust_item_FcBLj9"
+      ],
+      "name": "PA hero",
+      "settings": {
+        "eyebrow": "Made in the USA · Andean Alpaca",
+        "title": "Socks [worth]\nthe [distance.]",
+        "text": "Premium alpaca compression, ski, and running socks engineered for people who spend their day on their feet — athletes, travelers, professionals, and everyone in between.",
+        "primary_label": "Shop Compression →",
+        "primary_link": "",
+        "secondary_label": "The Alpaca Difference",
+        "secondary_link": "",
+        "rating_stars": "★★★★★",
+        "rating_text": "4.8 · 1,200+ reviews",
+        "badge_top": "Since",
+        "badge_middle": "2018",
+        "badge_bottom": "USA",
+        "tag_heading": "Compression Sock",
+        "tag_text": "15-20 mmHg graduated support\n64% Andean Alpaca · From $19.97"
+      }
+    },
+    "pa_marquee_kDixrR": {
+      "type": "pa-marquee",
+      "blocks": {
+        "item_Xi6pU3": {
+          "type": "item",
+          "settings": {
+            "text": "Warmer than merino"
+          }
+        },
+        "item_FdGwGV": {
+          "type": "item",
+          "settings": {
+            "text": "Naturally antimicrobial"
+          }
+        },
+        "item_pYXQFp": {
+          "type": "item",
+          "settings": {
+            "text": "Hypoallergenic — no itch"
+          }
+        },
+        "item_86nptq": {
+          "type": "item",
+          "settings": {
+            "text": "Moisture-wicking by nature"
+          }
+        },
+        "item_E9zYiL": {
+          "type": "item",
+          "settings": {
+            "text": "Made in the USA"
+          }
+        },
+        "item_UhtjGP": {
+          "type": "item",
+          "settings": {
+            "text": "Sustainably sourced"
+          }
+        }
+      },
+      "block_order": [
+        "item_Xi6pU3",
+        "item_FdGwGV",
+        "item_pYXQFp",
+        "item_86nptq",
+        "item_E9zYiL",
+        "item_UhtjGP"
+      ],
+      "name": "PA marquee",
+      "settings": {
+        "speed": 40
+      }
+    },
+    "pa_alpaca_difference_Xh7NWc": {
+      "type": "pa-alpaca-difference",
+      "blocks": {
+        "benefit_EnMXwT": {
+          "type": "benefit",
+          "settings": {
+            "number": "01",
+            "icon": "W",
+            "title": "Warmer per gram",
+            "text": "Hollow alpaca fibers trap more air than any other natural wool — keeping you 30% warmer than merino at the same weight, without the bulk."
+          }
+        },
+        "benefit_cKYTqL": {
+          "type": "benefit",
+          "settings": {
+            "number": "02",
+            "icon": "M",
+            "title": "Moves moisture",
+            "text": "Wicks sweat away from skin and dries 5x faster than cotton. Your feet stay dry on a 12-hour shift, a long flight, or a 20-mile run."
+          }
+        },
+        "benefit_rzedck": {
+          "type": "benefit",
+          "settings": {
+            "number": "03",
+            "icon": "N",
+            "title": "No itch, ever",
+            "text": "Alpaca contains no lanolin and has a smoother fiber surface than merino — making it naturally hypoallergenic, even on sensitive skin."
+          }
+        },
+        "benefit_kUJTRH": {
+          "type": "benefit",
+          "settings": {
+            "number": "04",
+            "icon": "A",
+            "title": "Antimicrobial",
+            "text": "Naturally resists odor-causing bacteria. Wear them all day. Re-wear them tomorrow. Your nose won't know."
+          }
+        },
+        "comparison_RNd4kA": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Warmth-to-weight",
+            "alpaca": "3x warmer",
+            "merino": "Standard"
+          }
+        },
+        "comparison_9dDPjU": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Hypoallergenic",
+            "alpaca": "✓ Lanolin-free",
+            "merino": "Contains lanolin"
+          }
+        },
+        "comparison_pEN3Pr": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Moisture-wicking",
+            "alpaca": "✓ 5x faster drying",
+            "merino": "Standard"
+          }
+        },
+        "comparison_kHgjMH": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Itch-free",
+            "alpaca": "✓",
+            "merino": "Often itchy"
+          }
+        },
+        "comparison_hQnJAy": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Sustainability",
+            "alpaca": "✓ Low water · No chemicals",
+            "merino": "High water use"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_EnMXwT",
+        "benefit_cKYTqL",
+        "benefit_rzedck",
+        "benefit_kUJTRH",
+        "comparison_RNd4kA",
+        "comparison_9dDPjU",
+        "comparison_pEN3Pr",
+        "comparison_kHgjMH",
+        "comparison_hQnJAy"
+      ],
+      "name": "PA alpaca difference",
+      "settings": {
+        "eyebrow": "The Alpaca Difference",
+        "title": "Why we ditched [merino]\nfor something rarer.",
+        "text": "Alpaca fiber has been worn in the Andes for 6,000 years for a reason. It's hollow at the core — making it warmer, lighter, and more breathable than merino wool. Naturally hypoallergenic. Antimicrobial. And softer than cashmere on day one.",
+        "show_comparison": true,
+        "comparison_col_1": "Pure Alpaca",
+        "comparison_col_2": "Merino Wool"
+      }
+    },
+    "pa_featured_product_story_QwrfBM": {
+      "type": "pa-featured-product-story",
+      "blocks": {
+        "bullet_CPY6wX": {
+          "type": "bullet",
+          "settings": {
+            "text": "15–20 mmHg graduated support — boosts circulation, reduces swelling"
+          }
+        },
+        "bullet_jaBcKG": {
+          "type": "bullet",
+          "settings": {
+            "text": "64% premium Andean alpaca for natural warmth and moisture control"
+          }
+        },
+        "bullet_tU9jEK": {
+          "type": "bullet",
+          "settings": {
+            "text": "Reinforced heel and toe — engineered to last 500+ wears"
+          }
+        },
+        "bullet_MrMLjX": {
+          "type": "bullet",
+          "settings": {
+            "text": "Made in the USA · 60-day returns"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_CPY6wX",
+        "bullet_jaBcKG",
+        "bullet_tU9jEK",
+        "bullet_MrMLjX"
+      ],
+      "name": "PA featured product story",
+      "settings": {
+        "eyebrow": "Best Seller · Compression",
+        "title": "Built for the\n[twelve-hour] shift.",
+        "rating_stars": "★★★★★",
+        "rating_text": "4.8 · 1,200+ reviews",
+        "text": "15–20 mmHg graduated compression in premium alpaca wool. Designed with nurses, teachers, travelers, and pregnant women in mind — the only compression sock that doesn't feel like medical equipment.",
+        "price": "$24.97",
+        "price_note": "Bundles from $59 (save 25%)",
+        "button_label": "Shop Compression →",
+        "button_link": ""
+      }
+    },
+    "pa_activity_grid_eBFbKn": {
+      "type": "pa-activity-grid",
+      "blocks": {
+        "activity_XE93mw": {
+          "type": "activity",
+          "settings": {
+            "collection": "",
+            "link": "",
+            "title": "Compression",
+            "text": "15–20 mmHg support for nurses, travelers, pregnancy, and recovery",
+            "background_color": "#5a6b48",
+            "background_color_2": "#2d3a23"
+          }
+        },
+        "activity_MwWHam": {
+          "type": "activity",
+          "settings": {
+            "collection": "",
+            "link": "",
+            "title": "Ski & Snowboard",
+            "text": "Padded, warm, dry — built for the mountain",
+            "background_color": "#8b9bb4",
+            "background_color_2": "#3a4a63"
+          }
+        },
+        "activity_TTzEKa": {
+          "type": "activity",
+          "settings": {
+            "collection": "",
+            "link": "",
+            "title": "Running",
+            "text": "Lightweight, anti-blister, made for miles",
+            "background_color": "#c47556",
+            "background_color_2": "#6b3320"
+          }
+        },
+        "activity_wU6Ftr": {
+          "type": "activity",
+          "settings": {
+            "collection": "",
+            "link": "",
+            "title": "Hiking",
+            "text": "Cushioned for trail · all-day comfort",
+            "background_color": "#b89a6f",
+            "background_color_2": "#5a4530"
+          }
+        },
+        "activity_UpHd7w": {
+          "type": "activity",
+          "settings": {
+            "collection": "",
+            "link": "",
+            "title": "Everyday",
+            "text": "The sock you'll reach for on Tuesdays",
+            "background_color": "#4a4a4a",
+            "background_color_2": "#1a1a1a"
+          }
+        }
+      },
+      "block_order": [
+        "activity_XE93mw",
+        "activity_MwWHam",
+        "activity_TTzEKa",
+        "activity_wU6Ftr",
+        "activity_UpHd7w"
+      ],
+      "name": "PA activity grid",
+      "settings": {
+        "eyebrow": "Shop By Activity",
+        "title": "For every [step]\nof the day.",
+        "text": "From the trail to the trauma bay, we make a sock for it. Three premium fiber blends, one obsession with how socks actually feel after hour ten."
+      }
+    },
+    "pa_press_logos_QERbNN": {
+      "type": "pa-press-logos",
+      "blocks": {
+        "logo_CKC6WK": {
+          "type": "logo",
+          "settings": {
+            "title": "Wirecutter",
+            "link": ""
+          }
+        },
+        "logo_DzMRYy": {
+          "type": "logo",
+          "settings": {
+            "title": "Bustle",
+            "link": ""
+          }
+        },
+        "logo_tefQCz": {
+          "type": "logo",
+          "settings": {
+            "title": "My Open Country",
+            "link": ""
+          }
+        },
+        "logo_ktWBnx": {
+          "type": "logo",
+          "settings": {
+            "title": "The Adventure Junkies",
+            "link": ""
+          }
+        },
+        "logo_eCYE6B": {
+          "type": "logo",
+          "settings": {
+            "title": "Outside",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_CKC6WK",
+        "logo_DzMRYy",
+        "logo_tefQCz",
+        "logo_ktWBnx",
+        "logo_eCYE6B"
+      ],
+      "name": "PA press logos",
+      "settings": {
+        "title": "As featured in"
+      }
+    },
+    "pa_story_hBtJzr": {
+      "type": "pa-story",
+      "blocks": {
+        "stat_T6kbV6": {
+          "type": "stat",
+          "settings": {
+            "value": "2018",
+            "label": "Founded"
+          }
+        },
+        "stat_MJDg3x": {
+          "type": "stat",
+          "settings": {
+            "value": "USA",
+            "label": "Made & Knit"
+          }
+        },
+        "stat_Rpa8Az": {
+          "type": "stat",
+          "settings": {
+            "value": "60",
+            "label": "Day Returns"
+          }
+        }
+      },
+      "block_order": [
+        "stat_T6kbV6",
+        "stat_MJDg3x",
+        "stat_Rpa8Az"
+      ],
+      "name": "PA story",
+      "settings": {
+        "eyebrow": "Our Story",
+        "title": "Six thousand years [of fiber.]\nSix years of fanatic detail.",
+        "lead": "\"We started Pure Athlete because we couldn't find a sock that worked as hard as we did.\"",
+        "text": "<p>Pure Athlete was founded in 2018 by athletes and outdoor obsessives who were tired of socks that didn't last past their second wash. We sourced alpaca because it's the rarest performance fiber on earth — softer than merino, warmer than wool, and naturally moisture-wicking without a single synthetic treatment.</p><p>Every pair is knit in the United States by family-owned mills that have been making socks for three generations. We stand behind every sock with a 60-day satisfaction guarantee.</p>"
+      }
+    },
+    "pa_footer_cta_URGet8": {
+      "type": "pa-footer-cta",
+      "name": "PA footer CTA",
+      "settings": {
+        "title": "Get [10% off] your first pair.",
+        "text": "Plus first dibs on new colors, restocks, and the occasional unreasonable sale.",
+        "button_label": "Join the List →",
+        "button_link": ""
+      }
+    },
+    "pa_faq_P7BaYm": {
+      "type": "pa-faq",
+      "blocks": {
+        "question_3McTL9": {
+          "type": "question",
+          "settings": {
+            "question": "What's the difference between alpaca and merino wool?",
+            "answer": "<p>Alpaca fiber is hollow, which means it traps more air and is naturally warmer per gram than merino. It's also lanolin-free, softer on the skin, and dries roughly 5x faster than cotton.</p>"
+          }
+        },
+        "question_AyW6dG": {
+          "type": "question",
+          "settings": {
+            "question": "How does 15-20 mmHg compression feel? Is it strong?",
+            "answer": "<p>15–20 mmHg is the most common compression range — strong enough to boost circulation and reduce swelling, gentle enough for daily wear without a prescription.</p>"
+          }
+        },
+        "question_RYMhgy": {
+          "type": "question",
+          "settings": {
+            "question": "Are these really machine washable?",
+            "answer": "<p>Yes — machine wash cold, hang dry. Alpaca is naturally antimicrobial, so most wearers can re-wear them more times between washes than synthetic socks.</p>"
+          }
+        },
+        "question_KiAxR6": {
+          "type": "question",
+          "settings": {
+            "question": "What's your return policy?",
+            "answer": "<p>We offer 60-day returns on all orders. If you're not satisfied for any reason, send them back within 60 days for a full refund.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_3McTL9",
+        "question_AyW6dG",
+        "question_RYMhgy",
+        "question_KiAxR6"
+      ],
+      "name": "PA FAQ",
+      "settings": {
+        "eyebrow": "Common Questions",
+        "title": "Everything you [wanted] to ask.",
+        "open_first": true
+      }
+    }
+  },
+  "order": [
+    "pa_hero_wYz96M",
+    "pa_marquee_kDixrR",
+    "pa_alpaca_difference_Xh7NWc",
+    "pa_featured_product_story_QwrfBM",
+    "pa_activity_grid_eBFbKn",
+    "pa_press_logos_QERbNN",
+    "pa_story_hBtJzr",
+    "pa_footer_cta_URGet8",
+    "pa_faq_P7BaYm"
+  ]
+}
