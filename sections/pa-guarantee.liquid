@@ -1,0 +1,165 @@
+{{ 'pa-guarantee.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-guarantee-main pa-section pa-padded">
+  <div class="pa-wrap">
+    <div class="pa-guarantee__inner">
+      <div class="pa-guarantee__badge-wrap">
+        <div class="pa-guarantee__badge">
+          <span class="pa-guarantee__badge-num">{{ section.settings.badge_number | escape }}</span>
+          <span class="pa-guarantee__badge-unit">{{ section.settings.badge_unit | escape }}</span>
+          <span class="pa-guarantee__badge-label">{{ section.settings.badge_label | escape }}</span>
+        </div>
+      </div>
+      <div class="pa-guarantee__content">
+        {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+        {%- if section.settings.title != blank -%}<h2 class="pa-title">{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+        {%- if section.settings.text != blank -%}<div class="pa-guarantee__text">{{ section.settings.text }}</div>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA Guarantee",
+  "class": "pa-guarantee-wrapper",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_number",
+      "label": "Badge number",
+      "default": "60"
+    },
+    {
+      "type": "text",
+      "id": "badge_unit",
+      "label": "Badge unit",
+      "default": "DAY"
+    },
+    {
+      "type": "text",
+      "id": "badge_label",
+      "label": "Badge label",
+      "default": "RETURNS"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Try them for [sixty] days.\nIf they don't deliver, send them back."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Body text",
+      "default": "<p>We know compression socks are personal. The right ones change how your feet feel at the end of a shift. The wrong ones are just expensive socks. So try them for 60 days — wear them through long shifts, wash them, put them through real life. If they're not for you, send them back for a full refund.</p><p>No restocking fees. No \"must be unworn\" small print. We pay return shipping. The whole point is to make this risk-free for you.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 60
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA Guarantee",
+      "category": "Custom"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  }
+}
+{% endschema %}

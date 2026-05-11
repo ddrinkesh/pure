@@ -1,0 +1,445 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "pa_hero_landing": {
+      "type": "pa-hero",
+      "blocks": {
+        "trust_made_usa": {
+          "type": "trust_item",
+          "settings": {
+            "text": "Made in USA"
+          }
+        },
+        "trust_returns": {
+          "type": "trust_item",
+          "settings": {
+            "text": "60-Day Returns"
+          }
+        },
+        "trust_hypoallergenic": {
+          "type": "trust_item",
+          "settings": {
+            "text": "Hypoallergenic Alpaca"
+          }
+        }
+      },
+      "block_order": [
+        "trust_made_usa",
+        "trust_returns",
+        "trust_hypoallergenic"
+      ],
+      "settings": {
+        "eyebrow": "For Nurses · Trusted by ER, L&D, and ICU nationwide",
+        "title": "Twelve hours on your feet.\n[Zero] aching at the end.",
+        "text": "The alpaca compression sock built specifically for nurses, ER staff, and anyone whose shift outlasts a regular sock. 15-20 mmHg graduated support, naturally hypoallergenic, and breathable enough to actually wear all day.",
+        "primary_label": "Shop Now — Save 25% →",
+        "primary_link": "",
+        "secondary_label": "",
+        "secondary_link": "",
+        "rating_stars": "★★★★★",
+        "rating_text": "[Stamped: live rating] · [Stamped: live review count] · 60-day returns",
+        "badge_top": "Save",
+        "badge_middle": "25%",
+        "badge_bottom": "3-Pack",
+        "tag_heading": "Compression Sock",
+        "tag_text": "15-20 mmHg graduated support\n64% Andean Alpaca · Most popular: 3-pack at $18.73/pair",
+        "padding_top": 80,
+        "padding_bottom": 96,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 72
+      }
+    },
+    "pa_marquee_landing": {
+      "type": "pa-marquee",
+      "blocks": {
+        "item_usa": {
+          "type": "item",
+          "settings": {
+            "text": "Made & Knit in the USA"
+          }
+        },
+        "item_returns": {
+          "type": "item",
+          "settings": {
+            "text": "60-Day Returns"
+          }
+        },
+        "item_family": {
+          "type": "item",
+          "settings": {
+            "text": "Family-Run Since 2018"
+          }
+        },
+        "item_hypo": {
+          "type": "item",
+          "settings": {
+            "text": "Lanolin-Free · No Itch"
+          }
+        },
+        "item_dry": {
+          "type": "item",
+          "settings": {
+            "text": "5x Faster Drying Than Cotton"
+          }
+        },
+        "item_anti": {
+          "type": "item",
+          "settings": {
+            "text": "Naturally Antimicrobial"
+          }
+        }
+      },
+      "block_order": [
+        "item_usa",
+        "item_returns",
+        "item_family",
+        "item_hypo",
+        "item_dry",
+        "item_anti"
+      ],
+      "settings": {
+        "speed": 40,
+        "padding_top": 16,
+        "padding_bottom": 16,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 16,
+        "padding_bottom_mobi": 16
+      }
+    },
+    "pa_alpaca_difference_landing": {
+      "type": "pa-alpaca-difference",
+      "blocks": {
+        "benefit_sweat": {
+          "type": "benefit",
+          "settings": {
+            "number": "01",
+            "icon": "✗",
+            "title": "Made of nylon and polyester — traps sweat all shift",
+            "text": "Synthetic compression socks trap moisture and heat. By hour eight they're sweaty, smelly, and leaving pressure marks on your calves."
+          }
+        },
+        "benefit_itch": {
+          "type": "benefit",
+          "settings": {
+            "number": "02",
+            "icon": "✗",
+            "title": "Itchy, scratchy, leaves indentation marks",
+            "text": "Drugstore compression is too tight — leaves marks, cuts circulation. Loses compression after 10 washes. Lasts a few months at best."
+          }
+        },
+        "benefit_alpaca": {
+          "type": "benefit",
+          "settings": {
+            "number": "03",
+            "icon": "✓",
+            "title": "64% Andean alpaca — breathes naturally, never sweaty",
+            "text": "Hypoallergenic, lanolin-free — zero itch on sensitive skin. Naturally antimicrobial — wear shift after shift, no smell. Holds compression for 500+ wears."
+          }
+        },
+        "comparison_sweat": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Moisture management",
+            "alpaca": "✓ Breathes — stays dry",
+            "merino": "Traps sweat all shift"
+          }
+        },
+        "comparison_itch": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Comfort",
+            "alpaca": "✓ Lanolin-free, no itch",
+            "merino": "Itchy, leaves marks"
+          }
+        },
+        "comparison_smell": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Odor control",
+            "alpaca": "✓ Naturally antimicrobial",
+            "merino": "Smells by hour eight"
+          }
+        },
+        "comparison_durability": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Durability",
+            "alpaca": "✓ 500+ wears, made in USA",
+            "merino": "Loses compression in 10 washes"
+          }
+        },
+        "comparison_compression": {
+          "type": "comparison",
+          "settings": {
+            "feature": "Compression fit",
+            "alpaca": "✓ 15-20 mmHg, no pressure lines",
+            "merino": "Often too tight, cuts circulation"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_sweat",
+        "benefit_itch",
+        "benefit_alpaca",
+        "comparison_sweat",
+        "comparison_itch",
+        "comparison_smell",
+        "comparison_durability",
+        "comparison_compression"
+      ],
+      "settings": {
+        "eyebrow": "Why Other Compression Socks Fail You",
+        "title": "Most compression socks were designed for [medical settings,]\nnot for the people who work in them.",
+        "text": "That's why they feel like medical equipment — too tight, too synthetic, too sweaty by the end of a long shift. We started over with a different fiber.",
+        "show_comparison": true,
+        "comparison_col_1": "The Alpaca Compression Sock",
+        "comparison_col_2": "Drugstore Compression",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 60
+      }
+    },
+    "pa_how_it_works_landing": {
+      "type": "pa-how-it-works",
+      "blocks": {
+        "step_compression": {
+          "type": "step",
+          "settings": {
+            "title": "Graduated 15-20 mmHg compression",
+            "text": "Tighter at the ankle, gradually looser up the calf — pushes blood back toward the heart and stops it pooling in your feet. Reduces swelling, leg fatigue, and varicose vein risk during long shifts."
+          }
+        },
+        "step_breathe": {
+          "type": "step",
+          "settings": {
+            "title": "Andean alpaca breathes like nothing else",
+            "text": "Hollow alpaca fibers pull moisture away from skin and dry 5x faster than cotton. Your feet stay dry through a 12-hour shift, even running between rooms in compression shoes."
+          }
+        },
+        "step_antimicrobial": {
+          "type": "step",
+          "settings": {
+            "title": "Naturally antimicrobial — no smell",
+            "text": "Alpaca contains natural antimicrobial proteins. Wear them all shift, throw them on again the next day if you have to — your nose won't know."
+          }
+        }
+      },
+      "block_order": [
+        "step_compression",
+        "step_breathe",
+        "step_antimicrobial"
+      ],
+      "settings": {
+        "eyebrow": "How It Works",
+        "title": "Three reasons your feet will [thank you] at hour twelve.",
+        "cta_link": "",
+        "cta_label": "See the offer →",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 60
+      }
+    },
+    "pa_reviews_landing": {
+      "type": "pa-reviews",
+      "settings": {
+        "eyebrow": "From the Floor",
+        "title": "What [nurses] are saying.",
+        "text": "Implement Stamped reviews widget filtered to nurse/healthcare tag. If no nurse reviews exist yet, hide this section until they do — do NOT publish placeholders.",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 60
+      }
+    },
+    "pa_bundles_landing": {
+      "type": "pa-bundles",
+      "blocks": {
+        "bundle_single": {
+          "type": "bundle",
+          "settings": {
+            "featured": false,
+            "tag": "/ Try It",
+            "kicker": "1 Pair",
+            "title": "$24.97",
+            "price": "$24.97",
+            "compare_price": "",
+            "savings": "",
+            "items": "Single pair · choice of color\nFree shipping at $50+\n60-day returns\nMade in the USA"
+          }
+        },
+        "bundle_three": {
+          "type": "bundle",
+          "settings": {
+            "featured": true,
+            "tag": "Most Popular",
+            "kicker": "/ Best Value",
+            "title": "3-Pack",
+            "price": "$56.18",
+            "compare_price": "$74.91",
+            "savings": "Save 25% · $18.73 per pair",
+            "items": "3 pairs · mix and match colors\nFree priority shipping\n60-day returns\nBonus: alpaca care guide\nShips in 1 business day"
+          }
+        },
+        "bundle_five": {
+          "type": "bundle",
+          "settings": {
+            "featured": false,
+            "tag": "/ Stock Up",
+            "kicker": "5-Pack",
+            "title": "$87.40",
+            "price": "$87.40",
+            "compare_price": "$124.85",
+            "savings": "Save 30% · $17.48 per pair",
+            "items": "5 pairs · the full work-week\nFree priority shipping\n60-day returns\nBonus: free travel pouch"
+          }
+        }
+      },
+      "block_order": [
+        "bundle_single",
+        "bundle_three",
+        "bundle_five"
+      ],
+      "settings": {
+        "eyebrow": "Pick Your Bundle",
+        "title": "Most nurses buy [three.]",
+        "text": "One in the laundry, one on your feet, one in the locker. Bundle and save up to 30% — and never have to find clean compression socks at 5am again.",
+        "button_label": "Shop the 3-Pack — Save $18.73 →",
+        "button_link": "",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 60
+      }
+    },
+    "pa_guarantee_landing": {
+      "type": "pa-guarantee",
+      "settings": {
+        "badge_number": "60",
+        "badge_unit": "DAY",
+        "badge_label": "RETURNS",
+        "eyebrow": "",
+        "title": "Try them for [sixty] days.\nIf they don't deliver, send them back.",
+        "text": "<p>We know compression socks are personal. The right ones change how your feet feel at the end of a shift. The wrong ones are just expensive socks. So try them for 60 days — wear them through long shifts, wash them, put them through real life. <strong>If they're not for you, send them back for a full refund.</strong></p><p>No restocking fees. No \"must be unworn\" small print. We pay return shipping. The whole point is to make this risk-free for you.</p>",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 60
+      }
+    },
+    "pa_faq_landing": {
+      "type": "pa-faq",
+      "blocks": {
+        "q_mmhg": {
+          "type": "question",
+          "settings": {
+            "question": "Will 15-20 mmHg be enough for a 12-hour shift?",
+            "answer": "<p>For most nurses, yes — 15-20 mmHg is the most-recommended over-the-counter range for daily wear and meaningful circulation support during long standing periods. It's strong enough to reduce swelling and leg fatigue, gentle enough to wear all day without leaving marks. If your doctor has prescribed 20-30 mmHg or higher, those are medical-grade and require a prescription.</p>"
+          }
+        },
+        "q_washing": {
+          "type": "question",
+          "settings": {
+            "question": "How do they hold up after a lot of washing?",
+            "answer": "<p>Very well. Machine wash cold, hang dry. Alpaca is naturally antimicrobial, so most nurses rewear them more times between washes than synthetic socks. The compression holds for 500+ wears when cared for correctly — far outlasting drugstore alternatives.</p>"
+          }
+        },
+        "q_allergy": {
+          "type": "question",
+          "settings": {
+            "question": "I'm allergic to wool — will I react to alpaca?",
+            "answer": "<p>Alpaca is lanolin-free, which is the primary irritant in most wool allergies. The vast majority of people with wool sensitivities have no reaction to alpaca. If you have a severe fiber allergy, patch-test first — and our 60-day return policy means you can try them risk-free.</p>"
+          }
+        },
+        "q_shoes": {
+          "type": "question",
+          "settings": {
+            "question": "How do they fit with compression shoes / Hokas / Danskos?",
+            "answer": "<p>They're designed to work with the shoes nurses actually wear. The low-profile knit fits cleanly inside Hokas, Danskos, Clogs, and most compression footwear without bunching. The seamless toe eliminates pressure points inside tighter shoes.</p>"
+          }
+        },
+        "q_shipping": {
+          "type": "question",
+          "settings": {
+            "question": "When will my order arrive?",
+            "answer": "<p>Standard orders ship within 1-2 business days. 3-pack and 5-pack bundles ship in 1 business day with free priority shipping. Most US orders arrive within 3-5 business days.</p>"
+          }
+        },
+        "q_returns": {
+          "type": "question",
+          "settings": {
+            "question": "Can I return them if they're not for me?",
+            "answer": "<p>Yes — 60 days, no questions asked. Wear them through real shifts. If they're not right for you, send them back for a full refund. No restocking fees, no \"must be unworn\" small print. We pay return shipping.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q_mmhg",
+        "q_washing",
+        "q_allergy",
+        "q_shoes",
+        "q_shipping",
+        "q_returns"
+      ],
+      "settings": {
+        "eyebrow": "Common Questions",
+        "title": "Things [nurses] ask us most.",
+        "open_first": true,
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 60,
+        "padding_bottom_mobi": 60
+      }
+    },
+    "pa_footer_cta_landing": {
+      "type": "pa-footer-cta",
+      "settings": {
+        "title": "Your feet have [worked hard enough.]",
+        "text": "Join the nurses, doctors, and healthcare workers who switched to Pure Athlete and never looked back.",
+        "button_label": "Shop the 3-Pack — Save 25% →",
+        "button_link": "",
+        "padding_top": 96,
+        "padding_bottom": 96,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 72,
+        "padding_bottom_mobi": 72
+      }
+    }
+  },
+  "order": [
+    "pa_hero_landing",
+    "pa_marquee_landing",
+    "pa_alpaca_difference_landing",
+    "pa_how_it_works_landing",
+    "pa_reviews_landing",
+    "pa_bundles_landing",
+    "pa_guarantee_landing",
+    "pa_faq_landing",
+    "pa_footer_cta_landing"
+  ]
+}

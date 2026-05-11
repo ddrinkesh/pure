@@ -1,0 +1,200 @@
+{{ 'pa-how-it-works.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+@media screen and (min-width: 750px) {
+#shopify-section-{{ section.id }} {
+margin-top: {{ section.settings.margin_top }}px;
+margin-bottom: {{ section.settings.margin_bottom }}px;
+}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+@media screen and (max-width: 749px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top_mobi }}px;
+padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-how-it-works-main pa-section pa-padded">
+  <div class="pa-wrap">
+    <div class="pa-hiw__header">
+      {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
+      {%- if section.settings.title != blank -%}<h2 class="pa-title">{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
+    </div>
+    <div class="pa-hiw__grid">
+      {%- for block in section.blocks -%}
+        <div class="pa-hiw__card" {{ block.shopify_attributes }}>
+          <div class="pa-hiw__num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</div>
+          {%- if block.settings.title != blank -%}<h3 class="pa-hiw__card-title">{{ block.settings.title | escape }}</h3>{%- endif -%}
+          {%- if block.settings.text != blank -%}<p class="pa-hiw__card-text">{{ block.settings.text | escape }}</p>{%- endif -%}
+        </div>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.cta_label != blank and section.settings.cta_link != blank -%}
+      <div class="pa-hiw__cta">
+        <a class="pa-hiw__btn" href="{{ section.settings.cta_link }}">{{ section.settings.cta_label | escape }}</a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PA How It Works",
+  "class": "pa-how-it-works-wrapper",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "How It Works"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Three reasons your feet will [thank you] at hour twelve."
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "CTA link"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "CTA label",
+      "default": "See the offer →"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 112
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Section Settings For Mobile"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobi",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobi",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 60
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Feature title"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Body",
+          "default": "Describe how this feature benefits the customer."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PA How It Works",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Graduated 15-20 mmHg compression",
+            "text": "Tighter at the ankle, gradually looser up the calf — pushes blood back toward the heart and stops it pooling in your feet. Reduces swelling, leg fatigue, and varicose vein risk during long shifts."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Andean alpaca breathes like nothing else",
+            "text": "Hollow alpaca fibers pull moisture away from skin and dry 5x faster than cotton. Your feet stay dry through a 12-hour shift, even running between rooms in compression shoes."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Naturally antimicrobial — no smell",
+            "text": "Alpaca contains natural antimicrobial proteins. Wear them all shift, throw them on again the next day if you have to — your nose won't know."
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "footer",
+      "header",
+      "custom.popups"
+    ]
+  }
+}
+{% endschema %}
