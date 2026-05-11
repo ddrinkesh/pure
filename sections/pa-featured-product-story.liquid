@@ -1,53 +1,106 @@
 {{ 'pa-featured-product-story.css' | asset_url | stylesheet_tag }}
 
 {%- liquid
-  assign image = section.settings.image
+  assign featured_product = all_products[section.settings.product]
+  assign show_product = false
+  if featured_product.handle != blank
+    assign show_product = true
+    assign product_image = featured_product.featured_image
+    assign product_title = featured_product.title
+    assign product_price = featured_product.price
+    assign product_compare_price = featured_product.compare_at_price
+    assign product_url = featured_product.url
+  endif
 -%}
 
 {%- style -%}
-@media screen and (min-width: 750px) {
-#shopify-section-{{ section.id }} {
-margin-top: {{ section.settings.margin_top }}px;
-margin-bottom: {{ section.settings.margin_bottom }}px;
-}
-.section-{{ section.id }}-padding {
-padding-top: {{ section.settings.padding_top }}px;
-padding-bottom: {{ section.settings.padding_bottom }}px;
-}
-}
-@media screen and (max-width: 749px) {
-.section-{{ section.id }}-padding {
-padding-top: {{ section.settings.padding_top_mobi }}px;
-padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
-}
-}
+  @media screen and (min-width: 750px) {
+  #shopify-section-{{ section.id }} {
+  margin-top: {{ section.settings.margin_top }}px;
+  margin-bottom: {{ section.settings.margin_bottom }}px;
+  }
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  }
+  @media screen and (max-width: 749px) {
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top_mobi }}px;
+  padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
+  }
+  }
 {%- endstyle -%}
 
 <div class="section-{{ section.id }} section-{{ section.id }}-padding section-{{ section.id }}-margin pa-featured-product-story-main pa-section pa-product pa-padded">
   <div class="pa-wrap pa-product__inner">
-    <div class="pa-product__image{% if image != blank %} pa-has-image{% endif %}">
-      {%- if image != blank -%}
-        {{ image | image_url: width: 1100 | image_tag: class: 'pa-media', loading: 'lazy', sizes: '(min-width: 900px) 45vw, 100vw' }}
+    {%- comment -%} ── IMAGE ── {%- endcomment -%}
+    <div class="pa-product__image{% if product_image != blank %} pa-has-image{% endif %}">
+      {%- if product_image != blank -%}
+        {{
+          product_image
+          | image_url: width: 1100
+          | image_tag: class: 'pa-media', loading: 'lazy', alt: product_title, sizes: '(min-width: 900px) 45vw, 100vw'
+        }}
       {%- endif -%}
     </div>
+
+    {%- comment -%} ── CONTENT ── {%- endcomment -%}
     <div>
-      {%- if section.settings.eyebrow != blank -%}<div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>{%- endif -%}
-      {%- if section.settings.title != blank -%}<h2>{{ section.settings.title | escape | newline_to_br | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
-      {%- if section.settings.rating_text != blank -%}
-        <div class="pa-product__rating"><span class="pa-stars">{{ section.settings.rating_stars | escape }}</span><span>{{ section.settings.rating_text | escape }}</span></div>
+      {%- comment -%} Eyebrow {%- endcomment -%}
+      {%- if section.settings.eyebrow != blank -%}
+        <div class="pa-eyebrow">{{ section.settings.eyebrow | escape }}</div>
       {%- endif -%}
-      {%- if section.settings.text != blank -%}<p class="pa-product__desc">{{ section.settings.text | escape }}</p>{%- endif -%}
-      <ul class="pa-product__bullets">
-        {%- for block in section.blocks -%}
-          <li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>
-        {%- endfor -%}
-      </ul>
+
+      {%- comment -%} Title {%- endcomment -%}
+      {%- if product_title != blank -%}
+        <h2>{{ product_title | escape }}</h2>
+      {%- endif -%}
+
+      {%- comment -%} Rating {%- endcomment -%}
+      {%- if section.settings.rating_text != blank -%}
+        <div class="pa-product__rating">
+          <span class="pa-stars">{{ section.settings.rating_stars | escape }}</span>
+          <span>{{ section.settings.rating_text | escape }}</span>
+        </div>
+      {%- endif -%}
+
+      {%- comment -%} Description {%- endcomment -%}
+      {%- if show_product and featured_product.description != blank -%}
+        <p class="pa-product__desc">{{ featured_product.description | strip_html | truncatewords: 30 }}</p>
+      {%- endif -%}
+
+      {%- comment -%} Bullets {%- endcomment -%}
+      {%- if section.blocks.size > 0 -%}
+        <ul class="pa-product__bullets">
+          {%- for block in section.blocks -%}
+            <li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+
+      {%- comment -%} Price {%- endcomment -%}
       <div class="pa-price-row">
-        {%- if section.settings.price != blank -%}<span class="pa-price">{{ section.settings.price | escape }}</span>{%- endif -%}
-        {%- if section.settings.price_note != blank -%}<span>{{ section.settings.price_note | escape }}</span>{%- endif -%}
+        {%- if show_product -%}
+          {%- if product_compare_price > product_price -%}
+            <span class="pa-price pa-price--sale">{{ product_price | money }}</span>
+            <span class="pa-price pa-price--compare"
+              ><s>{{ product_compare_price | money }}</s></span
+            >
+          {%- else -%}
+            <span class="pa-price">{{ product_price | money }}</span>
+          {%- endif -%}
+        {%- endif -%}
+        {%- if section.settings.price_note != blank -%}
+          <span>{{ section.settings.price_note | escape }}</span>
+        {%- endif -%}
       </div>
-      {%- if section.settings.button_label != blank -%}
-        <a href="{{ section.settings.button_link | default: '#' }}" class="pa-btn pa-btn--primary">{{ section.settings.button_label | escape }}</a>
+
+      {%- comment -%} CTA Button {%- endcomment -%}
+      {%- if show_product -%}
+        <a href="{{ product_url }}" class="pa-btn pa-btn--primary">
+          {{- section.settings.button_label | default: 'Shop now' | escape -}}
+        </a>
       {%- endif -%}
     </div>
   </div>
@@ -59,62 +112,42 @@ padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
   "class": "pa-featured-product-story-wrapper",
   "settings": [
     {
-      "type": "image_picker",
-      "id": "image",
-      "label": "Image"
+      "type": "product",
+      "id": "product",
+      "label": "Featured product",
+      "info": "Image, title, description, price, and URL are pulled automatically."
+    },
+    {
+      "type": "header",
+      "content": "Custom Elements"
     },
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
-      "default": "Best Seller · Compression"
-    },
-    {
-      "type": "textarea",
-      "id": "title",
-      "label": "Title",
-      "default": "Built for the\n[twelve-hour] shift."
+      "label": "Eyebrow"
     },
     {
       "type": "text",
       "id": "rating_stars",
       "label": "Rating stars",
-      "default": "★★★★★"
+      "info": "Example: ★★★★★"
     },
     {
       "type": "text",
       "id": "rating_text",
       "label": "Rating text",
-      "default": "4.8 · 1,200+ reviews"
-    },
-    {
-      "type": "textarea",
-      "id": "text",
-      "label": "Text",
-      "default": "15–20 mmHg graduated compression in premium alpaca wool. Designed with nurses, teachers, travelers, and pregnant women in mind — the only compression sock that doesn't feel like medical equipment."
-    },
-    {
-      "type": "text",
-      "id": "price",
-      "label": "Price",
-      "default": "$24.97"
+      "info": "Example: 4.8 · 1,200+ reviews"
     },
     {
       "type": "text",
       "id": "price_note",
-      "label": "Price note",
-      "default": "Bundles from $59 (save 25%)"
+      "label": "Price note"
     },
     {
       "type": "text",
       "id": "button_label",
       "label": "Button label",
-      "default": "Shop Compression →"
-    },
-    {
-      "type": "url",
-      "id": "button_link",
-      "label": "Button link"
+      "default": "Shop now"
     },
     {
       "type": "header",
@@ -232,12 +265,9 @@ padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
     }
   ],
   "disabled_on": {
-    "groups": [
-      "footer",
-      "header",
-      "custom.popups"
-    ]
+    "groups": ["footer", "header", "custom.popups"]
   },
   "tag": "section"
 }
 {% endschema %}
+

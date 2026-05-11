@@ -44,7 +44,13 @@
         "badge_middle": "2018",
         "badge_bottom": "USA",
         "tag_heading": "Compression Sock",
-        "tag_text": "15-20 mmHg graduated support\n64% Andean Alpaca · From $19.97"
+        "tag_text": "15-20 mmHg graduated support\n64% Andean Alpaca · From $19.97",
+        "padding_top": 80,
+        "padding_bottom": 96,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 80,
+        "padding_bottom_mobi": 96
       }
     },
     "pa_marquee_kDixrR": {
@@ -97,7 +103,13 @@
       ],
       "name": "PA marquee",
       "settings": {
-        "speed": 40
+        "speed": 40,
+        "padding_top": 16,
+        "padding_bottom": 16,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 16,
+        "padding_bottom_mobi": 16
       }
     },
     "pa_alpaca_difference_Xh7NWc": {
@@ -198,7 +210,13 @@
         "text": "Alpaca fiber has been worn in the Andes for 6,000 years for a reason. It's hollow at the core — making it warmer, lighter, and more breathable than merino wool. Naturally hypoallergenic. Antimicrobial. And softer than cashmere on day one.",
         "show_comparison": true,
         "comparison_col_1": "Pure Alpaca",
-        "comparison_col_2": "Merino Wool"
+        "comparison_col_2": "Merino Wool",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 112,
+        "padding_bottom_mobi": 112
       }
     },
     "pa_featured_product_story_QwrfBM": {
@@ -237,15 +255,18 @@
       ],
       "name": "PA featured product story",
       "settings": {
+        "product": "108n-copper-cushioned-socks",
         "eyebrow": "Best Seller · Compression",
-        "title": "Built for the\n[twelve-hour] shift.",
         "rating_stars": "★★★★★",
         "rating_text": "4.8 · 1,200+ reviews",
-        "text": "15–20 mmHg graduated compression in premium alpaca wool. Designed with nurses, teachers, travelers, and pregnant women in mind — the only compression sock that doesn't feel like medical equipment.",
-        "price": "$24.97",
         "price_note": "Bundles from $59 (save 25%)",
         "button_label": "Shop Compression →",
-        "button_link": ""
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 112,
+        "padding_bottom_mobi": 112
       }
     },
     "pa_activity_grid_eBFbKn": {
@@ -318,7 +339,71 @@
       "settings": {
         "eyebrow": "Shop By Activity",
         "title": "For every [step]\nof the day.",
-        "text": "From the trail to the trauma bay, we make a sock for it. Three premium fiber blends, one obsession with how socks actually feel after hour ten."
+        "text": "From the trail to the trauma bay, we make a sock for it. Three premium fiber blends, one obsession with how socks actually feel after hour ten.",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 112,
+        "padding_bottom_mobi": 112
+      }
+    },
+    "pa_reviews_JCWY3r": {
+      "type": "pa-reviews",
+      "blocks": {
+        "review_ri7E7m": {
+          "type": "review",
+          "settings": {
+            "stars": "5",
+            "headline": "\"Saved my 12-hour shifts\"",
+            "text": "I'm an ER nurse and I've tried every compression sock on the market. These are the first ones that don't make my feet sweat or itch by hour eight.",
+            "initial": "S",
+            "author": "Sarah K.",
+            "meta": "Nurse · Cleveland, OH",
+            "verified": true
+          }
+        },
+        "review_piUqt4": {
+          "type": "review",
+          "settings": {
+            "stars": "5",
+            "headline": "\"Better than Bombas\"",
+            "text": "Bought these on a whim because of the alpaca thing. They're noticeably warmer, softer, and after three months of heavy wear there's zero pilling.",
+            "initial": "M",
+            "author": "Marcus T.",
+            "meta": "Frequent flyer · Denver, CO",
+            "verified": true
+          }
+        },
+        "review_ha6xQf": {
+          "type": "review",
+          "settings": {
+            "stars": "5",
+            "headline": "\"Pregnancy lifesaver\"",
+            "text": "Third trimester, swollen ankles, every other compression sock left marks. These are the only ones I can wear all day comfortably.",
+            "initial": "A",
+            "author": "Anna R.",
+            "meta": "Expectant mom · Austin, TX",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "review_ri7E7m",
+        "review_piUqt4",
+        "review_ha6xQf"
+      ],
+      "name": "PA reviews",
+      "settings": {
+        "eyebrow": "What Wearers Say",
+        "title": "From the people [wearing them.]",
+        "text": "Customer stories from everyday wearers.",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 112,
+        "padding_bottom_mobi": 112
       }
     },
     "pa_press_logos_QERbNN": {
@@ -369,7 +454,13 @@
       ],
       "name": "PA press logos",
       "settings": {
-        "title": "As featured in"
+        "title": "As featured in",
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 64,
+        "padding_bottom_mobi": 64
       }
     },
     "pa_story_hBtJzr": {
@@ -407,7 +498,76 @@
         "eyebrow": "Our Story",
         "title": "Six thousand years [of fiber.]\nSix years of fanatic detail.",
         "lead": "\"We started Pure Athlete because we couldn't find a sock that worked as hard as we did.\"",
-        "text": "<p>Pure Athlete was founded in 2018 by athletes and outdoor obsessives who were tired of socks that didn't last past their second wash. We sourced alpaca because it's the rarest performance fiber on earth — softer than merino, warmer than wool, and naturally moisture-wicking without a single synthetic treatment.</p><p>Every pair is knit in the United States by family-owned mills that have been making socks for three generations. We stand behind every sock with a 60-day satisfaction guarantee.</p>"
+        "text": "<p>Pure Athlete was founded in 2018 by athletes and outdoor obsessives who were tired of socks that didn't last past their second wash. We sourced alpaca because it's the rarest performance fiber on earth — softer than merino, warmer than wool, and naturally moisture-wicking without a single synthetic treatment.</p><p>Every pair is knit in the United States by family-owned mills that have been making socks for three generations. We stand behind every sock with a 60-day satisfaction guarantee.</p>",
+        "padding_top": 128,
+        "padding_bottom": 128,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 128,
+        "padding_bottom_mobi": 128
+      }
+    },
+    "pa_bundles_XYgMnn": {
+      "type": "pa-bundles",
+      "blocks": {
+        "bundle_aLxcxq": {
+          "type": "bundle",
+          "settings": {
+            "featured": false,
+            "tag": "",
+            "kicker": "/ Single",
+            "title": "One Pair",
+            "price": "$24.97",
+            "compare_price": "",
+            "savings": "No discount applied",
+            "items": "1 pair · your choice of color\nFree shipping over $50\n60-day returns"
+          }
+        },
+        "bundle_iLn43U": {
+          "type": "bundle",
+          "settings": {
+            "featured": true,
+            "tag": "Most Popular",
+            "kicker": "/ Best Value",
+            "title": "Three-Pack",
+            "price": "$56.18",
+            "compare_price": "$74.91",
+            "savings": "Save 25% · $18.73 off",
+            "items": "3 pairs · mix and match colors\nFree priority shipping\n60-day returns\nBonus: Sock care guide"
+          }
+        },
+        "bundle_X6tNCk": {
+          "type": "bundle",
+          "settings": {
+            "featured": false,
+            "tag": "",
+            "kicker": "/ Subscribe",
+            "title": "Sock Subscription",
+            "price": "$19.98",
+            "compare_price": "$24.97",
+            "savings": "Save 20% every delivery",
+            "items": "1 new pair every 90 days\nSkip, swap, or cancel anytime\nFree shipping on every order"
+          }
+        }
+      },
+      "block_order": [
+        "bundle_aLxcxq",
+        "bundle_iLn43U",
+        "bundle_X6tNCk"
+      ],
+      "name": "PA bundles",
+      "settings": {
+        "eyebrow": "Bundle & Save",
+        "title": "Most wearers buy [three.]",
+        "text": "One to wear, one to wash, one for the gym bag. Bundle and save up to 25% on the compression sock — and never run out.",
+        "button_label": "Build Your Bundle →",
+        "button_link": "",
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 112,
+        "padding_bottom_mobi": 112
       }
     },
     "pa_footer_cta_URGet8": {
@@ -417,7 +577,13 @@
         "title": "Get [10% off] your first pair.",
         "text": "Plus first dibs on new colors, restocks, and the occasional unreasonable sale.",
         "button_label": "Join the List →",
-        "button_link": ""
+        "button_link": "",
+        "padding_top": 96,
+        "padding_bottom": 96,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 96,
+        "padding_bottom_mobi": 96
       }
     },
     "pa_faq_P7BaYm": {
@@ -462,7 +628,13 @@
       "settings": {
         "eyebrow": "Common Questions",
         "title": "Everything you [wanted] to ask.",
-        "open_first": true
+        "open_first": true,
+        "padding_top": 112,
+        "padding_bottom": 112,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top_mobi": 112,
+        "padding_bottom_mobi": 112
       }
     }
   },
@@ -472,8 +644,10 @@
     "pa_alpaca_difference_Xh7NWc",
     "pa_featured_product_story_QwrfBM",
     "pa_activity_grid_eBFbKn",
+    "pa_reviews_JCWY3r",
     "pa_press_logos_QERbNN",
     "pa_story_hBtJzr",
+    "pa_bundles_XYgMnn",
     "pa_footer_cta_URGet8",
     "pa_faq_P7BaYm"
   ]

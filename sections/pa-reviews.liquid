@@ -29,7 +29,16 @@ padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
     <div class="pa-review-grid">
       {%- for block in section.blocks -%}
         <div class="pa-review-card" {{ block.shopify_attributes }}>
-          <div class="pa-stars">{{ block.settings.stars | escape }}</div>
+          <div class="pa-stars">
+            {%- assign star_count = block.settings.stars | plus: 0 -%}
+            {%- for i in (1..5) -%}
+              {%- if i <= star_count -%}
+                ★
+              {%- else -%}
+                <span style="opacity: 0.3;">★</span>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
           <div class="pa-review-headline">{{ block.settings.headline | escape }}</div>
           <p class="pa-review-body">{{ block.settings.text | escape }}</p>
           <div class="pa-review-author">
@@ -144,10 +153,17 @@ padding-bottom: {{ section.settings.padding_bottom_mobi }}px;
       "name": "Review",
       "settings": [
         {
-          "type": "text",
+          "type": "select",
           "id": "stars",
           "label": "Stars",
-          "default": "★★★★★"
+          "options": [
+            { "value": "1", "label": "1 Star" },
+            { "value": "2", "label": "2 Stars" },
+            { "value": "3", "label": "3 Stars" },
+            { "value": "4", "label": "4 Stars" },
+            { "value": "5", "label": "5 Stars" }
+          ],
+          "default": "5"
         },
         {
           "type": "text",
